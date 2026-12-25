@@ -14,7 +14,7 @@
   <a href="#whats-in-a-design-system">What's inside</a>
 </p>
 
-`vdb-designs` is a library of standalone visual identities pulled from earlier skill-built websites. The library starts with four designs and is built to grow: every entry lives in its own folder and can be added without changing the format. **Every design and every site in this repo was made by AI agents** as part of an agent skill design test. Each system captures the style, not the layout: tokens, type, colour, shapes, components, motion and voice that another agent can apply to a completely different product. Open the [live gallery](https://tibedev.github.io/vdb-designs/) to pick a design and browse the real site it came from.
+`vdb-designs` is a library of standalone visual identities pulled from earlier skill-built websites. The library starts with four designs and is built to grow: every entry lives in its own folder and can be added without changing the format. Every design was made with the [vdb-design skill](https://github.com/TibeDev/vdb-stack) from [vdb-stack](https://github.com/TibeDev/vdb-stack), and **every design and site in this repo was made by AI agents** with that skill. Each system captures the style, not the layout: tokens, type, colour, shapes, components, motion and voice that another agent can apply to a completely different product. Open the [live gallery](https://tibedev.github.io/vdb-designs/) to pick a design and browse the real site it came from.
 
 ## What you get
 
@@ -25,7 +25,7 @@
 - **Copy-paste tokens.** Every document opens with ready-to-paste CSS custom properties for type, colour, spacing, radii, shadows and easing.
 - **Component recipes.** Buttons, forms, cards, navigation, dialogs and feedback states are specified with values and interaction rules.
 - **No layout blueprints.** The docs describe visual DNA and reusable styling rules, not how to rebuild the original pages.
-- **Made by AI agents.** Every design system and included site was created by AI agents, then reviewed and assembled by hand.
+- **Made with vdb-design.** Every design system comes from the [vdb-design skill](https://github.com/TibeDev/vdb-stack) in [vdb-stack](https://github.com/TibeDev/vdb-stack), built by AI agents and reviewed by hand.
 
 ## Designs
 
@@ -74,4 +74,4 @@ Every `design-system.md` is standalone and follows the same shape:
 
 ## Credits
 
-Created by Tibe Van den Brande (TibeDev) as part of an agent skill design test. Every design system and source site was made by AI agents. The gallery page follows the style of [tibedev.github.io](https://github.com/TibeDev/tibedev.github.io); the included sites are static builds served with GitHub Pages. Fonts named in the documents are open source under the SIL Open Font License.
+Created by Tibe Van den Brande (TibeDev). Every design system was made with the [vdb-design skill](https://github.com/TibeDev/vdb-stack) from [vdb-stack](https://github.com/TibeDev/vdb-stack); every design system and source site was made by AI agents. The gallery page follows the style of [tibedev.github.io](https://github.com/TibeDev/tibedev.github.io); the included sites are static builds served with GitHub Pages. Fonts named in the documents are open source under the SIL Open Font License.

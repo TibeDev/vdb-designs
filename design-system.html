@@ -125,6 +125,8 @@ nav.main a.nav-github svg{display:block}
 
 footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
 .foot{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--grey)}
+.foot a{text-decoration:none;border-bottom:1px solid rgba(111,110,102,.45);transition:color .2s,border-color .2s}
+.foot a:hover{color:var(--accent);border-color:var(--accent)}
 
 @media(max-width:700px){
   .viewer{padding-top:26px}
@@ -177,6 +179,7 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
 <footer>
   <div class="wrap foot">
     <span>© 2026 Tibe Van den Brande</span>
+    <span>made with <a href="https://github.com/TibeDev/vdb-stack" target="_blank" rel="noopener">vdb-design</a> from vdb-stack</span>
   </div>
 </footer>
 
