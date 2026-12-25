@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunday Club · Coffee for the best morning of the week</title>
+  <meta name="description" content="Sunday Club is an independent specialty coffee roaster making four small-batch blends for slow mornings. Meet the blends, learn the Sunday pour and join the club.">
+  <meta name="theme-color" content="#F1C453">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23F1C453'/%3E%3Cpath d='M9 26h22' stroke='%2324150E' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M12.5 26a7.5 7.5 0 0 1 15 0' fill='%23C43B22'/%3E%3Cpath d='M20 8v3.6M9.4 11.4l2.6 2.6M30.6 11.4L28 14' stroke='%2324150E' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero.jpg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sunday Club, back to top">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 25.5h24" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M12 25.5a8 8 0 0 1 16 0" fill="currentColor"/>
+          <path d="M20 7v3.4M8.8 10.6l2.4 2.4M31.2 10.6l-2.4 2.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-word">Sunday Club</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#blends">Blends</a>
+        <a href="#ritual">The ritual</a>
+        <a href="#sourcing">Sourcing</a>
+        <a href="#journal">Journal</a>
+      </nav>
+
+      <a class="btn btn-ink header-cta" href="#club">
+        Join the club
+        <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="menu-label">Menu</span>
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="#blends">Blends</a>
+      <a href="#ritual">The ritual</a>
+      <a href="#sourcing">Sourcing</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <a class="btn btn-ink" href="#club">Join the club</a>
+    <p class="mobile-contact">14 Orchard Lane, Eastside<br><a href="mailto:hello@sundayclub.coffee">hello@sundayclub.coffee</a></p>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <h1 class="hero-title" id="hero-title">
+          <span class="tw tw-sunday"><span class="ti">Sunday</span></span>
+          <span class="tw tw-club"><span class="ti">Club</span></span>
+        </h1>
+
+        <figure class="hero-media">
+          <div class="hero-photo">
+            <img src="assets/img/hero.jpg" width="1600" height="1067" alt="Two hands cupping a flat white with leaf latte art in a café." fetchpriority="high">
+          </div>
+        </figure>
+
+        <div class="hero-copy">
+          <p class="hero-lead">Small-batch coffee for the best morning of the week. Four blends, carefully sourced, roasted slowly in the city.</p>
+          <div class="hero-actions">
+            <a class="btn btn-ink" href="#blends">
+              Meet the blends
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="link-arrow" href="#ritual">
+              Learn the Sunday pour
+              <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blends section-pad" id="blends" aria-labelledby="blends-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 id="blends-title">Pick your Sunday.</h2>
+          <p class="section-lead">Four blends with strong opinions. Each one built for a different kind of morning, all roasted in small batches on Tuesdays.</p>
+        </div>
+
+        <div class="blend-tabs" role="tablist" aria-label="Choose a blend" data-reveal>
+          <button class="blend-tab" type="button" role="tab" id="tab-first-light" aria-controls="blend-view" aria-selected="false" tabindex="-1" data-blend="first-light">
+            <span class="blend-tab-name">First Light</span>
+            <span class="blend-tab-price">$19</span>
+          </button>
+          <button class="blend-tab" type="button" role="tab" id="tab-slow-sunday" aria-controls="blend-view" aria-selected="true" tabindex="0" data-blend="slow-sunday">
+            <span class="blend-tab-name">Slow Sunday</span>
+            <span class="blend-tab-price">$21</span>
+          </button>
+          <button class="blend-tab" type="button" role="tab" id="tab-porch-swing" aria-controls="blend-view" aria-selected="false" tabindex="-1" data-blend="porch-swing">
+            <span class="blend-tab-name">Porch Swing</span>
+            <span class="blend-tab-price">$20</span>
+          </button>
+          <button class="blend-tab" type="button" role="tab" id="tab-night-owl" aria-controls="blend-view" aria-selected="false" tabindex="-1" data-blend="night-owl">
+            <span class="blend-tab-name">Night Owl</span>
+            <span class="blend-tab-price">$21</span>
+          </button>
+        </div>
+
+        <div class="blend-view" id="blend-view" role="tabpanel" aria-labelledby="tab-slow-sunday" tabindex="0">
+          <div class="stage" id="stage" data-theme="slow-sunday">
+            <div class="stage-glow" aria-hidden="true"></div>
+            <svg class="stage-bean stage-bean-a" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M6 20C4 10 16 2 30 4c10 1 15 7 13 13-2 7-14 12-26 10C10 26 7 24 6 20Z" fill="currentColor"/><path d="M11 22c10-2 16-8 22-15" stroke="var(--stage-bean-line)" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+            <svg class="stage-bean stage-bean-b" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M6 20C4 10 16 2 30 4c10 1 15 7 13 13-2 7-14 12-26 10C10 26 7 24 6 20Z" fill="currentColor"/><path d="M11 22c10-2 16-8 22-15" stroke="var(--stage-bean-line)" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+
+            <div class="pack" aria-hidden="true">
+              <div class="pack-crimp"></div>
+              <div class="pack-body">
+                <div class="pack-brand">
+                  <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                    <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                    <path d="M8 25.5h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M12 25.5a8 8 0 0 1 16 0" fill="currentColor"/>
+                    <path d="M20 7v3.4M8.8 10.6l2.4 2.4M31.2 10.6l-2.4 2.4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+                  </svg>
+                  <span>Sunday Club</span>
+                </div>
+                <span class="pack-side">Small batch · Roasted Tuesdays</span>
+                <div class="pack-name" id="pack-name">Slow<br>Sunday</div>
+                <div class="pack-motif" id="pack-motif"></div>
+                <div class="pack-foot">
+                  <span id="pack-weight">250 g</span>
+                  <span>Whole bean</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="blend-detail" id="blend-detail">
+            <p class="blend-notes" id="detail-notes">Cocoa nib, dried cherry, brown sugar.</p>
+            <p class="blend-desc" id="detail-desc">Our house blend and the reason the club exists. Round, sweet and made for a second cup. Pull it as espresso or top it with hot milk.</p>
+            <dl class="blend-specs">
+              <div><dt>Origin</dt><dd id="detail-origin">Huila, Colombia + Cerrado, Brazil</dd></div>
+              <div><dt>Process</dt><dd id="detail-process">Natural caturra + pulped natural</dd></div>
+              <div><dt>Roast</dt><dd id="detail-roast">Medium</dd></div>
+              <div><dt>Best brewed</dt><dd id="detail-best">Espresso, milk drinks, moka pot</dd></div>
+            </dl>
+            <div class="blend-actions">
+              <button class="btn btn-ink" type="button" id="choose-blend">
+                Start with this blend
+                <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 4v11M5.5 10.5 10 15l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="blend-price"><span id="detail-price">$21</span> <span class="blend-price-unit">per 250 g bag</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ritual section-pad" id="ritual" aria-labelledby="ritual-title">
+      <div class="wrap ritual-grid">
+        <figure class="ritual-media reveal-img" data-reveal>
+          <img src="assets/img/ritual.jpg" width="1400" height="933" alt="A gooseneck kettle pouring water into a pour-over dripper above glass carafes in warm window light." loading="lazy">
+        </figure>
+
+        <div class="ritual-content">
+          <h2 id="ritual-title" data-reveal>Four minutes, if you have them.</h2>
+          <p class="ritual-lead" data-reveal>Good filter coffee does not need much. A kettle, a paper filter and a little attention. This is how we brew on Sundays: 20 grams of coffee, 320 grams of water, one slow pour.</p>
+          <p class="recipe-line" data-reveal>20 g coffee · 320 g water at 94°C · medium-fine grind</p>
+
+          <div class="brew" id="brew" data-reveal>
+            <div class="timer-wrap">
+              <svg class="timer-ring" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+                <circle class="timer-track" cx="120" cy="120" r="104" fill="none" stroke-width="6"/>
+                <circle class="timer-progress" id="timer-progress" cx="120" cy="120" r="104" fill="none" stroke-width="6" stroke-linecap="round"/>
+              </svg>
+              <div class="timer-face">
+                <span class="timer-time" id="timer-display" role="timer" aria-label="Brew time remaining">04:00</span>
+                <span class="timer-state" id="timer-state" aria-live="polite">Ready when you are</span>
+              </div>
+            </div>
+
+            <div class="brew-guide">
+              <ol class="brew-steps" id="brew-steps">
+                <li data-step="0">Bloom with 60 g of water and wait.</li>
+                <li data-step="1">Pour slowly in circles to 200 g.</li>
+                <li data-step="2">Top up to 320 g.</li>
+                <li data-step="3">Let it draw down. Step away.</li>
+                <li data-step="4">Swirl the server and wait a beat.</li>
+                <li data-step="5">Pour two cups and sit down.</li>
+              </ol>
+              <div class="brew-controls">
+                <button class="btn btn-butter" type="button" id="timer-toggle">Start the timer</button>
+                <button class="text-btn" type="button" id="timer-reset">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sourcing section-pad" id="sourcing" aria-labelledby="sourcing-title">
+      <div class="wrap">
+        <div class="source-head">
+          <h2 id="sourcing-title" data-reveal>Good beans take their time.</h2>
+          <p data-reveal>We buy small lots straight from four growing partners, pay above the market rate and roast in 12 kg batches every Tuesday. Nothing sits on a shelf for long.</p>
+        </div>
+
+        <div class="source-collage">
+          <figure class="source-main reveal-img" data-reveal>
+            <img src="assets/img/roaster.jpg" width="1400" height="934" alt="Freshly roasted beans tumbling out of the drum of a small-batch coffee roaster." loading="lazy">
+          </figure>
+          <div class="source-aside">
+            <p class="source-quote" data-reveal>Twelve kilos at a time, roasted on Tuesdays and rested for ten days before they leave us.</p>
+            <figure class="source-small reveal-img" data-reveal>
+              <img src="assets/img/sack.jpg" width="1000" height="667" alt="A burlap sack filled to the brim with roasted coffee beans." loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <table class="farm-table" data-reveal>
+          <caption class="sr-only">The four farms we buy from</caption>
+          <thead>
+            <tr>
+              <th scope="col">Growing partner</th>
+              <th scope="col">Where</th>
+              <th scope="col">What we buy</th>
+              <th scope="col">With us since</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Guji Highlands Growers</th>
+              <td data-label="Where">Oromia, Ethiopia</td>
+              <td data-label="What we buy">Washed heirloom</td>
+              <td data-label="With us since">2021</td>
+            </tr>
+            <tr>
+              <th scope="row">Finca La Esperanza</th>
+              <td data-label="Where">Huila, Colombia</td>
+              <td data-label="What we buy">Natural caturra</td>
+              <td data-label="With us since">2022</td>
+            </tr>
+            <tr>
+              <th scope="row">Nuevo Horizonte</th>
+              <td data-label="Where">Huehuetenango, Guatemala</td>
+              <td data-label="What we buy">Washed bourbon</td>
+              <td data-label="With us since">2022</td>
+            </tr>
+            <tr>
+              <th scope="row">Fazenda Boa Vista</th>
+              <td data-label="Where">Cerrado, Brazil</td>
+              <td data-label="What we buy">Pulped natural</td>
+              <td data-label="With us since">2021</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="journal section-pad" id="journal" aria-labelledby="journal-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 id="journal-title">Notes from the slow side.</h2>
+          <p class="section-lead">Short reads for long cups.</p>
+        </div>
+
+        <div class="journal-grid">
+          <article class="story story-feature" data-reveal>
+            <div class="story-media">
+              <img src="assets/img/journal-second-cup.jpg" width="1000" height="1500" alt="A tall stack of pancakes topped with blueberries beside a glass of orange juice on a dark wooden table." loading="lazy">
+            </div>
+            <div class="story-text">
+              <h3>The case for a second cup</h3>
+              <p>One cup is a habit. Two is a decision to stay at the table a little longer. A short defense of the slowest meal of the week.</p>
+              <button class="story-open" type="button" data-story="second-cup" aria-label="Read The case for a second cup">
+                Read the note
+                <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <div class="story-list">
+            <article class="story story-row" data-reveal>
+              <div class="story-media">
+                <img src="assets/img/journal-rest.jpg" width="1100" height="877" alt="A cup of espresso, a jar of ground coffee and scattered roasted beans on a dark wooden table." loading="lazy">
+              </div>
+              <div class="story-text">
+                <h3>Ten days in the cupboard</h3>
+                <p>Why we rest every roast before it reaches your kitchen, and why the fridge is for milk.</p>
+                <button class="story-open" type="button" data-story="ten-days" aria-label="Read Ten days in the cupboard">
+                  Read the note
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <article class="story story-row" data-reveal>
+              <div class="story-media">
+                <img src="assets/img/journal-window.jpg" width="1000" height="1500" alt="A cappuccino in a white cup and saucer on a pale blue table." loading="lazy">
+              </div>
+              <div class="story-text">
+                <h3>A table by the window</h3>
+                <p>Why our roastery has sixteen seats, one east-facing window and a radio that stays low.</p>
+                <button class="story-open" type="button" data-story="window" aria-label="Read A table by the window">
+                  Read the note
+                  <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="club section-pad" id="club" aria-labelledby="club-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 id="club-title">Sundays, delivered.</h2>
+          <p class="section-lead">A fresh bag at your door on a rhythm that suits you. Swap blends, skip a week or stop whenever you like.</p>
+        </div>
+
+        <div class="club-grid">
+          <form class="club-form" id="club-form" novalidate data-reveal>
+            <fieldset class="field-group">
+              <legend>Choose your blend</legend>
+              <div class="option-grid option-grid-two">
+                <label class="opt"><input type="radio" name="blend" value="first-light"><span>First Light <span class="opt-price">$19</span></span></label>
+                <label class="opt"><input type="radio" name="blend" value="slow-sunday" checked><span>Slow Sunday <span class="opt-price">$21</span></span></label>
+                <label class="opt"><input type="radio" name="blend" value="porch-swing"><span>Porch Swing <span class="opt-price">$20</span></span></label>
+                <label class="opt"><input type="radio" name="blend" value="night-owl"><span>Night Owl <span class="opt-price">$21</span></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>How often?</legend>
+              <div class="option-row">
+                <label class="opt"><input type="radio" name="rhythm" value="weekly"><span>Every Sunday</span></label>
+                <label class="opt"><input type="radio" name="rhythm" value="fortnightly" checked><span>Every other Sunday</span></label>
+                <label class="opt"><input type="radio" name="rhythm" value="monthly"><span>First Sunday</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-group">
+              <legend>Bag size</legend>
+              <div class="option-row">
+                <label class="opt"><input type="radio" name="size" value="250" checked><span>250 g</span></label>
+                <label class="opt"><input type="radio" name="size" value="500"><span>500 g</span></label>
+              </div>
+            </fieldset>
+
+            <div class="email-field">
+              <label for="club-email">Email address</label>
+              <input id="club-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="club-email-error">
+              <p class="form-error" id="club-email-error" role="alert" hidden>Enter an email address so we can send your first box details.</p>
+            </div>
+
+            <div class="form-submit">
+              <button class="btn btn-ink" type="submit">
+                Start my Sundays
+                <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M10.5 5.5 15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="form-note">First box ships Thursday. Skip, swap or cancel any time.</p>
+            </div>
+          </form>
+
+          <aside class="club-card" aria-live="polite" aria-atomic="true">
+            <div class="card-top">
+              <span class="card-brand">
+                <svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                  <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <path d="M8 25.5h24" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+                  <path d="M12 25.5a8 8 0 0 1 16 0" fill="currentColor"/>
+                  <path d="M20 7v3.4M8.8 10.6l2.4 2.4M31.2 10.6l-2.4 2.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                Sunday Club
+              </span>
+              <span class="card-kind">Coffee club</span>
+            </div>
+            <p class="card-blend" id="card-blend">Slow Sunday</p>
+            <p class="card-meta" id="card-meta">Every other Sunday · 250 g whole bean</p>
+            <div class="card-tear" aria-hidden="true"></div>
+            <div class="card-price-row">
+              <span class="card-price" id="card-price">$21</span>
+              <span class="card-per">per box</span>
+            </div>
+            <p class="card-note">Roasted on Tuesday. Rested ten days. At your door on Thursday.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="wrap">
+      <h2 class="footer-title" id="footer-title" data-reveal>See you on Sunday.</h2>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Roastery</h3>
+          <p>14 Orchard Lane<br>Eastside</p>
+          <p>Thu–Sat 7–3<br>Sun 8–2<br>Closed Monday</p>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <p><a href="mailto:hello@sundayclub.coffee">hello@sundayclub.coffee</a></p>
+          <p>Wholesale enquiries welcome.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Wander</h3>
+          <ul>
+            <li><a href="#blends">Blends</a></li>
+            <li><a href="#ritual">The ritual</a></li>
+            <li><a href="#sourcing">Sourcing</a></li>
+            <li><a href="#journal">Journal</a></li>
+            <li><a href="#club">Join the club</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Sunday Club Coffee Roasters</p>
+        <p>Roasted slowly in small batches.</p>
+        <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-grid">
+      <div class="dialog-media">
+        <img id="dialog-img" src="assets/img/journal-second-cup.jpg" alt="" width="1000" height="1500">
+      </div>
+      <div class="dialog-content" id="dialog-content">
+        <div class="dialog-top">
+          <span class="dialog-time" id="dialog-time"></span>
+          <button class="dialog-close" type="button" id="dialog-close" aria-label="Close article">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <h2 id="dialog-title"></h2>
+        <div class="dialog-body" id="dialog-body"></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mingle · Design together, live</title>
+  <meta name="description" content="Mingle is the shared canvas where your whole team designs in real time. Every cursor has a name, every edit lands live, and it all runs on your own machine. No cloud required.">
+  <meta name="theme-color" content="#F4EFE4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%2317150F'/%3E%3Cpath d='M8 9l11 8-5.5.9 3.2 6.5-3 1.4-3.2-6.5-3.8 3.8z' fill='%23C8F169'/%3E%3Cpath d='M22 17l10 7.4-5 .9 2.8 5.7-2.7 1.3-2.8-5.7-3.5 3.5z' fill='%23FF5C35'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/fonts/instrument-sans/font.css">
+  <link rel="stylesheet" href="assets/fonts/dm-mono/font.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Mingle home">
+        <svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#17150F"/>
+          <path d="M8 9l11 8-5.5.9 3.2 6.5-3 1.4-3.2-6.5-3.8 3.8z" fill="#C8F169"/>
+          <path d="M22 17l10 7.4-5 .9 2.8 5.7-2.7 1.3-2.8-5.7-3.5 3.5z" fill="#FF5C35"/>
+        </svg>
+        <span class="brand-word">mingle</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#multiplayer">Multiplayer</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#notes">Notes</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="#start">Start a canvas</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="wrap mobile-nav" aria-label="Mobile">
+        <a href="#multiplayer">Multiplayer</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#notes">Notes</a>
+        <a class="btn btn-primary btn-lg" href="#start">Start a canvas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-title-wrap">
+          <h1 class="hero-title" id="hero-title">Make it<br>together.<span class="hero-caret" aria-hidden="true"></span></h1>
+          <i class="hero-handle hh-1"></i><i class="hero-handle hh-2"></i><i class="hero-handle hh-3"></i><i class="hero-handle hh-4"></i>
+        </div>
+        <p class="hero-lead">Mingle is the shared canvas where your whole team designs in real time. Every cursor has a name, every edit lands live, and nobody waits their turn. It runs on your machine, not our cloud.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#start">
+            Start a free canvas
+            <svg class="icon-arrow" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M9.5 4.5L14 9l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="btn btn-ghost btn-lg" id="try-board" type="button">
+            Try the live board
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p class="hero-meta">Free to start · Runs on your machine · No cloud required</p>
+      </div>
+
+      <div class="hero-canvas">
+        <svg class="hs-blob" viewBox="0 0 200 200" aria-hidden="true">
+          <path fill="currentColor" d="M45.6 22.5c20.4-10.8 46-6.5 67.9 1.8 21.9 8.3 40 23.8 49.4 46.6 9.4 22.8 10.1 52.9-2.3 74.7-12.4 21.8-37.9 35.3-63.6 38.2-25.7 2.9-51.6-4.8-68.9-23.9C11 140.8 4.8 113 10.9 86.6 17 60.2 25.2 33.3 45.6 22.5Z"/>
+        </svg>
+        <svg class="hs-burst" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 2l7 30 21-22-10 29 30-8-27 16 29 11-31 3 17 24-26-19-4 32-8-31-22 22 10-29-29 7 27-15L5 40l31-4-18-23 27 19z" fill="currentColor"/>
+        </svg>
+        <svg class="hs-squiggle" viewBox="0 0 230 64" aria-hidden="true">
+          <path d="M10 38c18-32 38-32 56 0s38 32 56 0 38-32 56 0 26 22 42 10" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+        </svg>
+
+        <div class="hero-designer hd-maya" data-designer="maya" aria-hidden="true">
+          <div class="hd-prop hd-note">
+            <span class="hd-note-text">softer corners,<br>warmer words?<span class="hd-note-caret"></span></span>
+            <span class="hd-note-author"><i></i>Maya</span>
+          </div>
+          <span class="hd-cursor" style="--c:#FF5C35">
+            <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <span class="hd-tag">Maya</span>
+          </span>
+        </div>
+
+        <div class="hero-designer hd-jon" data-designer="jon">
+          <div class="hd-prop hd-palette" role="group" aria-label="Try a hero color">
+            <span class="hd-pal-label" aria-hidden="true">palette</span>
+            <div class="hd-sw">
+              <button class="hd-sw-btn is-picked" type="button" data-accent="#C8F169" style="--sw:#C8F169" aria-label="Lime hero color" aria-pressed="true"></button>
+              <button class="hd-sw-btn" type="button" data-accent="#FF5C35" style="--sw:#FF5C35" aria-label="Flame hero color" aria-pressed="false"></button>
+              <button class="hd-sw-btn" type="button" data-accent="#5BB8FF" style="--sw:#5BB8FF" aria-label="Sky hero color" aria-pressed="false"></button>
+              <button class="hd-sw-btn" type="button" data-accent="#FFCB47" style="--sw:#FFCB47" aria-label="Sun hero color" aria-pressed="false"></button>
+            </div>
+          </div>
+          <span class="hd-cursor" style="--c:#5BB8FF" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <span class="hd-tag">Jon</span>
+          </span>
+        </div>
+
+        <div class="hero-designer hd-priya" data-designer="priya" aria-hidden="true">
+          <div class="hd-prop hd-sticker">
+            <svg viewBox="0 0 100 100">
+              <g stroke="#17150F" stroke-width="3.4" stroke-linecap="round">
+                <path d="M50 5v9M50 86v9M5 50h9M86 50h9M18 18l6.5 6.5M75.5 75.5L82 82M82 18l-6.5 6.5M24.5 75.5L18 82"/>
+              </g>
+              <circle cx="50" cy="50" r="27" fill="#FF5C35" stroke="#17150F" stroke-width="3.6"/>
+              <circle cx="40" cy="45" r="3" fill="#17150F"/>
+              <circle cx="60" cy="45" r="3" fill="#17150F"/>
+              <path d="M37 57c4 6 22 6 26 0" fill="none" stroke="#17150F" stroke-width="3.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="hd-cursor" style="--c:#FFA9D2">
+            <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <span class="hd-tag">Priya</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multiplayer -->
+    <section class="multiplayer" id="multiplayer" aria-labelledby="mp-title">
+      <div class="wrap">
+        <div class="mp-intro">
+          <h2 class="section-title" id="mp-title">Multiplayer,<br>for real.</h2>
+          <p class="section-lead">Not another screen share. Not a folder full of v7_FINAL files. Just a living canvas where everyone can move, point and make things at the same time, running on your own machine.</p>
+        </div>
+
+        <div class="mp-board-wrap">
+          <div class="mp-board-blob" aria-hidden="true"></div>
+          <svg class="mp-board-burst" width="92" height="92" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M50 2l7 30 21-22-10 29 30-8-27 16 29 11-31 3 17 24-26-19-4 32-8-31-22 22 10-29-29 7 27-15L5 40l31-4-18-23 27 19z" fill="#FF5C35"/>
+          </svg>
+
+          <div class="board-app" id="board" aria-label="Live Mingle board demo">
+            <div class="app-bar">
+              <div class="app-file">
+                <span class="app-file-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.2 8.2h5.6M8 5.4v5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <strong>Spring launch</strong>
+                <span class="app-sub">/ moodboard</span>
+              </div>
+              <div class="app-right">
+                <div class="presence" role="group" aria-label="People on this board">
+                  <span class="avatar avatar-you" title="You">Y</span>
+                  <button class="avatar avatar-btn avatar-maya" type="button" data-follow="maya" data-name="Maya" title="Follow Maya" aria-label="Follow Maya's cursor" aria-pressed="false">M</button>
+                  <button class="avatar avatar-btn avatar-jon" type="button" data-follow="jon" data-name="Jon" title="Follow Jon" aria-label="Follow Jon's cursor" aria-pressed="false">J</button>
+                  <button class="avatar avatar-btn avatar-priya" type="button" data-follow="priya" data-name="Priya" title="Follow Priya" aria-label="Follow Priya's cursor" aria-pressed="false">P</button>
+                </div>
+                <button class="share-btn" id="share-board" type="button" aria-label="Share board link">
+                  <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5l3-3M5 7l-1.6 1.6a2.5 2.5 0 003.5 3.5L8.5 10.5M11 9l1.6-1.6a2.5 2.5 0 00-3.5-3.5L7.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>Share</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="viewport" id="viewport">
+              <div class="viewport-grid" aria-hidden="true"></div>
+              <div class="follow-bar" id="follow-bar" hidden>
+                <span id="follow-label">Following Maya</span>
+                <span class="follow-sep" aria-hidden="true">·</span>
+                <button id="follow-stop" type="button">Stop</button>
+              </div>
+
+              <div class="scene" id="scene">
+                <div class="artboard selectable is-selected" data-paint="lime" role="button" tabindex="0" aria-pressed="true">
+                  <div class="poster">
+                    <div class="poster-top"><span>Spring '26</span><span>New season</span></div>
+                    <div class="poster-title">make<br>room.</div>
+                    <div class="poster-foot">
+                      <svg class="poster-smiley" viewBox="0 0 64 64" aria-hidden="true">
+                        <circle cx="32" cy="32" r="26" fill="#FF5C35" stroke="#17150F" stroke-width="4"/>
+                        <circle cx="23" cy="27" r="3.2" fill="#17150F"/>
+                        <circle cx="41" cy="27" r="3.2" fill="#17150F"/>
+                        <path d="M20 38c4 7 20 7 24 0" fill="none" stroke="#17150F" stroke-width="4" stroke-linecap="round"/>
+                      </svg>
+                      <p>ideas need<br>company</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="note selectable draggable" data-paint="pink" style="--tilt:3deg; left:55%; top:8%; width:29%" role="button" tabindex="0" aria-pressed="false">
+                  <span class="note-text">what if the logo could wave?</span>
+                  <div class="note-author"><i class="author-dot author-dot-maya"></i>Maya</div>
+                </div>
+
+                <div class="shape-pill selectable draggable" data-paint="sky" style="--tilt:-5deg; left:59%; top:43%; width:29%; height:17%" role="button" tabindex="0" aria-pressed="false" aria-label="Squiggle shape">
+                  <svg viewBox="0 0 160 44" aria-hidden="true">
+                    <path d="M12 26c10-22 22-22 32 0s22 22 32 0 22-22 32 0 22 22 32 0" fill="none" stroke="#17150F" stroke-width="6" stroke-linecap="round"/>
+                  </svg>
+                </div>
+
+                <div class="shape-star selectable draggable" data-paint="sun" style="--tilt:8deg; left:64%; top:61%; width:19%" role="button" tabindex="0" aria-pressed="false" aria-label="Star shape">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <polygon points="50,4 61,27 85,15 73,39 96,50 73,61 85,85 61,73 50,96 39,73 15,85 27,61 4,50 27,39 15,15 39,27" fill="currentColor" stroke="#17150F" stroke-width="3" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+
+                <div class="live-cursor cursor-maya" data-cursor="maya" style="--c:#FF5C35" aria-hidden="true">
+                  <svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                  <span class="cursor-tag">Maya</span>
+                </div>
+                <div class="live-cursor cursor-jon" data-cursor="jon" style="--c:#5BB8FF" aria-hidden="true">
+                  <svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                  <span class="cursor-tag">Jon</span>
+                </div>
+                <div class="live-cursor cursor-priya" data-cursor="priya" style="--c:#FFA9D2" aria-hidden="true">
+                  <svg class="cursor-arrow" viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                  <span class="cursor-tag">Priya</span>
+                </div>
+              </div>
+
+              <div class="dock" role="group" aria-label="Board tools">
+                <button class="swatch" type="button" data-color="lime" style="--sw:#C8F169" aria-label="Lime" aria-pressed="true" title="Lime"></button>
+                <button class="swatch" type="button" data-color="flame" style="--sw:#FF5C35" aria-label="Flame" aria-pressed="false" title="Flame"></button>
+                <button class="swatch" type="button" data-color="sky" style="--sw:#5BB8FF" aria-label="Sky" aria-pressed="false" title="Sky"></button>
+                <button class="swatch" type="button" data-color="pink" style="--sw:#FFA9D2" aria-label="Pink" aria-pressed="false" title="Pink"></button>
+                <button class="swatch" type="button" data-color="sun" style="--sw:#FFCB47" aria-label="Sun" aria-pressed="false" title="Sun"></button>
+                <span class="dock-divider" aria-hidden="true"></span>
+                <button class="add-note" id="add-note" type="button">+ Note</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="board-caption">This board is live. Drag a shape, pick a color, or click an avatar to follow someone.</p>
+        </div>
+
+        <div class="mp-layout">
+          <div class="mp-comments">
+            <div class="mp-copy">
+              <h3>A comment thread for every pixel.</h3>
+              <p>Pin feedback right where it belongs. Reply, resolve, move on. Nobody has to describe which button they mean.</p>
+            </div>
+
+            <div class="thread-app">
+              <div class="thread-canvas">
+                <div class="thread-art">
+                  <div class="ta-nav">
+                    <strong>Sundae Club</strong>
+                    <span>Menu&nbsp;&nbsp; Story&nbsp;&nbsp; Cart</span>
+                  </div>
+                  <div class="ta-title-row pin-anchor">
+                    <p class="ta-title">A little<br>scoop of<br>happy.</p>
+                    <button class="c-pin pin-jon" type="button" data-thread="jon" aria-pressed="false" aria-label="Open Jon's comment thread">J</button>
+                  </div>
+                  <div class="ta-bottom">
+                    <div class="pin-anchor ta-btn-wrap">
+                      <span class="ta-btn">Join the club <span aria-hidden="true">→</span></span>
+                      <button class="c-pin pin-maya is-active" type="button" data-thread="maya" aria-pressed="true" aria-label="Open Maya's comment thread">M</button>
+                    </div>
+                    <svg class="ta-sun" viewBox="0 0 140 140" aria-hidden="true">
+                      <g stroke="#17150F" stroke-width="5" stroke-linecap="round">
+                        <path d="M70 8v12M70 120v12M8 70h12M120 70h12M26 26l8.5 8.5M105.5 105.5L114 114M114 26l-8.5 8.5M34.5 105.5L26 114"/>
+                      </g>
+                      <circle cx="70" cy="70" r="40" fill="#FF5C35" stroke="#17150F" stroke-width="5"/>
+                      <circle cx="56" cy="64" r="4.2" fill="#17150F"/>
+                      <circle cx="84" cy="64" r="4.2" fill="#17150F"/>
+                      <path d="M52 80c6 10 30 10 36 0" fill="none" stroke="#17150F" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <aside class="thread-panel" aria-label="Comment thread">
+                <div class="thread-head">
+                  <strong>Comments</strong>
+                  <span id="thread-count">Thread 1 of 2</span>
+                </div>
+                <ol class="thread-list" id="thread-list" aria-live="polite"></ol>
+                <form class="thread-form" id="thread-form">
+                  <label class="sr-only" for="thread-input">Reply in thread</label>
+                  <input id="thread-input" type="text" placeholder="Reply in thread…" maxlength="140" autocomplete="off">
+                  <button type="submit" aria-label="Send reply">
+                    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M9.5 4.5L14 9l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </form>
+              </aside>
+            </div>
+          </div>
+
+          <div class="mp-side">
+            <div class="mp-local">
+              <span class="mp-local-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h8M12 16v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Local by default.</h3>
+              <p>Mingle runs entirely on your machine. No cloud account, no upload step, no server in the middle. Your team joins straight from your computer.</p>
+            </div>
+
+            <div class="mp-side-item">
+              <h3>Cursors with names. And opinions.</h3>
+              <p>Every teammate gets a color and a name tag, so you always know who's pointing at what. Their selection shows up the second it happens.</p>
+            </div>
+
+            <div class="mp-side-item">
+              <h3>Same file. Same second. No conflicts.</h3>
+              <p>Edits land as people make them, so nobody's working on a stale copy. No refreshing. No re-exporting. No &ldquo;can you send me the latest?&rdquo;</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section class="use-cases" id="use-cases" aria-labelledby="uc-title">
+      <div class="wrap">
+        <div class="uc-head">
+          <h2 class="section-title" id="uc-title">One canvas.<br>Every kind of making.</h2>
+          <p class="section-lead">Sprint on a rebrand, map a launch or rebuild the homepage. Mingle bends around the way your team actually works.</p>
+        </div>
+
+        <div class="uc-layout">
+          <div class="uc-tabs" role="group" aria-label="Ways teams use Mingle">
+            <div class="uc-tab-item is-active" data-uc="brand">
+              <h3 class="uc-tab-heading" role="presentation">
+                <button class="uc-tab" id="tab-brand" type="button" aria-expanded="true" aria-controls="desc-brand panel-brand">
+                  <span>Brand sprint</span>
+                  <svg class="uc-chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </h3>
+              <div class="uc-desc" id="desc-brand" aria-hidden="false">
+                <div class="uc-desc-inner"><p>Moodboards, palettes, type tests and the big idea, all in one room. Watch a direction take shape before the meeting ends.</p></div>
+              </div>
+            </div>
+
+            <div class="uc-tab-item" data-uc="launch">
+              <h3 class="uc-tab-heading" role="presentation">
+                <button class="uc-tab" id="tab-launch" type="button" aria-expanded="false" aria-controls="desc-launch panel-launch">
+                  <span>Product launch</span>
+                  <svg class="uc-chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </h3>
+              <div class="uc-desc" id="desc-launch" aria-hidden="true">
+                <div class="uc-desc-inner"><p>Flows, screens, empty states and those last-minute copy tweaks. Design and product stay on the same page, literally.</p></div>
+              </div>
+            </div>
+
+            <div class="uc-tab-item" data-uc="web">
+              <h3 class="uc-tab-heading" role="presentation">
+                <button class="uc-tab" id="tab-web" type="button" aria-expanded="false" aria-controls="desc-web panel-web">
+                  <span>Site refresh</span>
+                  <svg class="uc-chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </h3>
+              <div class="uc-desc" id="desc-web" aria-hidden="true">
+                <div class="uc-desc-inner"><p>Wireframes, hero options and component notes in one living board. Swap the copy, test the layout, ship with confidence.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="uc-stage" id="uc-stage" data-active="brand">
+            <div class="uc-preview uc-preview-brand is-active" id="panel-brand" role="region" aria-labelledby="tab-brand" data-preview="brand">
+              <div class="pv-sheet" style="--tilt:-1.5deg">
+                <div class="pv-content brand-content">
+                  <div class="brand-top">
+                    <p class="pv-brand-title">Sundae<br>Club</p>
+                    <svg class="brand-sun" viewBox="0 0 140 140" aria-hidden="true">
+                      <g stroke="#17150F" stroke-width="4.5" stroke-linecap="round">
+                        <path d="M70 6v13M70 121v13M6 70h13M121 70h13M25 25l9 9M106 106l9 9M115 25l-9 9M34 106l-9 9"/>
+                      </g>
+                      <circle cx="70" cy="70" r="41" fill="#FF5C35" stroke="#17150F" stroke-width="4.5"/>
+                      <circle cx="56" cy="64" r="4" fill="#17150F"/>
+                      <circle cx="84" cy="64" r="4" fill="#17150F"/>
+                      <path d="M52 80c6 10 30 10 36 0" fill="none" stroke="#17150F" stroke-width="4.5" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="brand-mid">
+                    <div class="brand-type">
+                      <span class="brand-aa">Aa</span>
+                      <span class="brand-type-cap">Instrument Sans / 600 + 400</span>
+                    </div>
+                    <svg class="brand-squiggle" viewBox="0 0 190 44" aria-hidden="true">
+                      <path d="M6 26c12-24 24-24 36 0s24 24 36 0 24-24 36 0 24 24 36 0 24-24 36 0" fill="none" stroke="#5BB8FF" stroke-width="7" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div class="brand-bottom">
+                    <div class="brand-palette" aria-hidden="true">
+                      <div class="bp-item"><i style="--c:#FF5C35"></i><span>Flame</span></div>
+                      <div class="bp-item"><i style="--c:#C8F169"></i><span>Lime</span></div>
+                      <div class="bp-item"><i style="--c:#5BB8FF"></i><span>Sky</span></div>
+                    </div>
+                    <div class="brand-note">
+                      <span>rounder corners, warmer words</span>
+                      <span class="bp-author"><i></i>Maya</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="uc-preview uc-preview-launch" id="panel-launch" role="region" aria-labelledby="tab-launch" data-preview="launch" aria-hidden="true" inert>
+              <div class="pv-sheet" style="--tilt:1.4deg">
+                <div class="pv-content launch-content">
+                  <div class="phone phone-a">
+                    <div class="pa-art" aria-hidden="true">
+                      <i class="pa-sun"></i>
+                      <i class="pa-cloud"></i>
+                      <i class="pa-hill"></i>
+                    </div>
+                    <div class="pa-copy">
+                      <p class="pa-title">Slow mornings, sorted.</p>
+                      <span class="pa-btn">Start the day <span aria-hidden="true">→</span></span>
+                    </div>
+                  </div>
+                  <div class="phone phone-b">
+                    <span class="pb-label">This week</span>
+                    <div class="pb-stat"><strong>72%</strong><span>slower mornings</span></div>
+                    <div class="pb-bars" aria-hidden="true">
+                      <i style="--h:38%;--b:#5BB8FF"></i>
+                      <i style="--h:62%;--b:#F4EFE4"></i>
+                      <i style="--h:84%;--b:#C8F169"></i>
+                      <i style="--h:50%;--b:#FF5C35"></i>
+                      <i style="--h:72%;--b:#5BB8FF"></i>
+                    </div>
+                    <div class="pb-pills"><span>Sleep</span><span>Focus</span></div>
+                  </div>
+                  <div class="launch-side">
+                    <div class="ls-spec">
+                      <div class="ls-head"><span>Empty state</span><i class="ls-dot"></i></div>
+                      <div class="ls-sk l1"></div>
+                      <div class="ls-sk l2"></div>
+                      <div class="ls-sk l3"></div>
+                      <div class="ls-ready">Ready for dev ✓</div>
+                    </div>
+                    <div class="ls-note">
+                      <span>ship the calmer flow?</span>
+                      <span class="ls-author"><i></i>Jon</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="uc-preview uc-preview-web" id="panel-web" role="region" aria-labelledby="tab-web" data-preview="web" aria-hidden="true" inert>
+              <div class="pv-sheet" style="--tilt:-.9deg">
+                <div class="pv-content web-content">
+                  <div class="browser-bar" aria-hidden="true">
+                    <div class="browser-dots"><i></i><i></i><i></i></div>
+                    <span class="browser-url">sundae.club</span>
+                  </div>
+                  <div class="web-page">
+                    <div class="web-nav" aria-hidden="true">
+                      <strong>Sundae Club</strong>
+                      <div class="web-links"><span>Menu</span><span>Story</span><span>Find us</span></div>
+                      <span class="web-order">Order</span>
+                    </div>
+                    <div class="web-hero">
+                      <div class="web-copy">
+                        <p class="web-title">A little<br>scoop of<br>happy.</p>
+                        <p class="web-body">Small-batch ice cream, delivered to your door.</p>
+                        <span class="web-cta">Find your flavor <span aria-hidden="true">→</span></span>
+                      </div>
+                      <div class="web-visual-wrap" aria-hidden="true">
+                        <div class="web-visual">
+                          <svg class="wv-sun" viewBox="0 0 140 140">
+                            <g stroke="#17150F" stroke-width="5" stroke-linecap="round">
+                              <path d="M70 6v12M70 122v12M6 70h12M122 70h12M25 25l8.5 8.5M106.5 106.5L115 115M115 25l-8.5 8.5M33.5 106.5L25 115"/>
+                            </g>
+                            <circle cx="70" cy="70" r="41" fill="#FF5C35" stroke="#17150F" stroke-width="5"/>
+                            <circle cx="56" cy="64" r="4.2" fill="#17150F"/>
+                            <circle cx="84" cy="64" r="4.2" fill="#17150F"/>
+                            <path d="M52 80c6 10 30 10 36 0" fill="none" stroke="#17150F" stroke-width="5" stroke-linecap="round"/>
+                          </svg>
+                          <svg class="wv-squiggle" viewBox="0 0 160 36"><path d="M6 20c10-18 20-18 30 0s20 18 30 0 20-18 30 0 20 18 30 0 20-18 30 0" fill="none" stroke="#5BB8FF" stroke-width="6" stroke-linecap="round"/></svg>
+                        </div>
+                        <div class="web-cursor">
+                          <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="#FF5C35" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                          <span>Maya</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="notes" id="notes" aria-labelledby="notes-title">
+      <div class="wrap notes-layout">
+        <div class="notes-intro">
+          <h2 class="section-title" id="notes-title">Notes from<br>the canvas.</h2>
+          <p class="section-lead">What happens when reviews stop being performances and start being teamwork.</p>
+        </div>
+
+        <figure class="quote-feature">
+          <blockquote>“We stopped scheduling reviews just to watch someone share a screen. Now we just work on it together.”</blockquote>
+          <figcaption>
+            <span class="feature-avatar" aria-hidden="true">M</span>
+            <span class="feature-name"><strong>Maya Chen</strong><span>Design lead, Fieldnote</span></span>
+          </figcaption>
+        </figure>
+
+        <div class="notes-stack">
+          <figure class="nq nq-paper">
+            <span class="nq-pin nq-pin-flame" aria-hidden="true">J</span>
+            <blockquote>“The first time a client dragged a shape on our board, they got it. No deck needed.”</blockquote>
+            <figcaption><strong>Jon Bell</strong><span>Founder, Studio Okay</span></figcaption>
+          </figure>
+          <figure class="nq nq-dark">
+            <span class="nq-pin nq-pin-sky" aria-hidden="true">P</span>
+            <blockquote>“Our kickoffs went from an hour of talking to twenty minutes of making.”</blockquote>
+            <figcaption><strong>Priya Nair</strong><span>Head of Product, Tandem</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="start" id="start" aria-labelledby="start-title">
+      <div class="cta-cursor cta-maya" aria-hidden="true" style="--c:#FF5C35">
+        <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>Maya</span>
+      </div>
+      <div class="cta-cursor cta-jon" aria-hidden="true" style="--c:#5BB8FF">
+        <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>Jon</span>
+      </div>
+      <div class="cta-cursor cta-priya" aria-hidden="true" style="--c:#FFA9D2">
+        <svg viewBox="0 0 24 24"><path d="M4 2l15 10.2-6.8 1 3.7 7.7-3.4 1.6-3.7-7.7-4.8 4.7z" fill="currentColor" stroke="#17150F" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span>Priya</span>
+      </div>
+
+      <div class="wrap cta-wrap">
+        <h2 class="cta-title" id="start-title">Your next idea<br>needs company.</h2>
+        <p class="cta-lead">Start a canvas, invite your people and see what happens when nobody has to wait their turn.</p>
+
+        <form class="start-form" id="start-form" novalidate>
+          <div class="cta-field" id="cta-field">
+            <label class="sr-only" for="start-email">Work email</label>
+            <input id="start-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="start-msg">
+            <button class="btn btn-lime btn-lg" type="submit">
+              Start a canvas
+              <svg class="icon-arrow" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M9.5 4.5L14 9l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="start-msg" id="start-msg" role="status" aria-live="polite"></div>
+          <div class="start-success" id="start-success" role="status" hidden>
+            <span class="success-check" aria-hidden="true">✓</span>
+            <span id="start-success-text"></span>
+          </div>
+        </form>
+        <p class="cta-meta">Free to start · No credit card · Runs on your machine</p>
+      </div>
+
+      <footer class="site-footer">
+        <div class="wrap">
+          <div class="footer-top">
+            <a class="brand brand-footer" href="#top" aria-label="Mingle home">
+              <svg class="brand-mark" width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+                <rect width="40" height="40" rx="12" fill="#C8F169"/>
+                <path d="M8 9l11 8-5.5.9 3.2 6.5-3 1.4-3.2-6.5-3.8 3.8z" fill="#17150F"/>
+                <path d="M22 17l10 7.4-5 .9 2.8 5.7-2.7 1.3-2.8-5.7-3.5 3.5z" fill="#FF5C35"/>
+              </svg>
+              <span class="brand-word">mingle</span>
+            </a>
+            <nav class="footer-nav" aria-label="Footer">
+              <a href="#multiplayer">Multiplayer</a>
+              <a href="#use-cases">Use cases</a>
+              <a href="#notes">Notes</a>
+              <a href="#top">Back to top</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>Made for people who make things together.</span>
+            <span>© 2026 Mingle</span>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

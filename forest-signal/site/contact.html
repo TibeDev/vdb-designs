@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PULSE</title>
+  <meta name="description" content="Talk to the PULSE team about a demo, pricing, an enterprise rollout or a technical question. We reply within one business day.">
+  <meta name="theme-color" content="#f4f0e7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="PULSE home">
+        <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>PULSE</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="product.html">Product</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a demo</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a class="mobile-menu__link" href="product.html">Product</a>
+      <a class="mobile-menu__link" href="features.html">Features</a>
+      <a class="mobile-menu__link" href="pricing.html">Pricing</a>
+      <a class="mobile-menu__link" href="contact.html" aria-current="page">Contact</a>
+      <div class="mobile-menu__footer">
+        <a class="btn btn--primary btn--block" href="#contact-form">Book a demo</a>
+        <p>Or email <a href="mailto:hello@pulse.app">hello@pulse.app</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__intro">
+            <h1 class="contact__title">Let's talk support.</h1>
+            <p class="contact__lead">Tell us what your queue looks like, what you have tried and where it still hurts. A real person on our team will read it and reply within one business day.</p>
+
+            <div class="contact__methods">
+              <div class="contact-method">
+                <span>Email</span>
+                <a href="mailto:hello@pulse.app">hello@pulse.app</a>
+              </div>
+              <div class="contact-method">
+                <span>Phone</span>
+                <a href="tel:+14155550142">+1 (415) 555-0142</a>
+              </div>
+              <div class="contact-method">
+                <span>Hours</span>
+                <div>
+                  <strong>Monday to Friday, 9:00 to 18:00 ET</strong>
+                  <small>Messages sent outside these hours are answered the next business morning.</small>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span>Based in</span>
+                <div>
+                  <strong>San Francisco, CA</strong>
+                  <small>Remote teammates across US and European time zones.</small>
+                </div>
+              </div>
+            </div>
+
+            <ol class="next-steps">
+              <li><strong>We reply within one business day.</strong>A person who knows the product reads every message. No autoresponder loop.</li>
+              <li><strong>We learn how your support works.</strong>Channels, team size, tools and the part of the queue that hurts most.</li>
+              <li><strong>We show you PULSE in your context.</strong>A 30-minute walkthrough built on your real scenarios, not a canned deck.</li>
+            </ol>
+          </div>
+
+          <div class="contact-form-wrap" id="contact-form">
+            <h2>Send us a message</h2>
+            <p class="contact-form-wrap__intro">Share a few details and we will route your note to the right person. All fields are required.</p>
+            <p class="form-context" data-form-context hidden></p>
+
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Full name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" placeholder="Priya Nair" required aria-describedby="name-error">
+                  <p class="field__error" id="name-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="email">Work email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="priya@northwindgoods.com" required aria-describedby="email-error">
+                  <p class="field__error" id="email-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="company">Company</label>
+                  <input id="company" name="company" type="text" autocomplete="organization" placeholder="Northwind Goods" required aria-describedby="company-error">
+                  <p class="field__error" id="company-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="teamSize">Support team size</label>
+                  <select id="teamSize" name="teamSize" required aria-describedby="teamSize-error">
+                    <option value="">Select team size</option>
+                    <option value="1-5">1 to 5 agents</option>
+                    <option value="6-15">6 to 15 agents</option>
+                    <option value="16-30">16 to 30 agents</option>
+                    <option value="31-60">31 to 60 agents</option>
+                    <option value="61-plus">61 or more agents</option>
+                  </select>
+                  <p class="field__error" id="teamSize-error" aria-live="polite"></p>
+                </div>
+                <div class="field field--full">
+                  <label for="interest">What would you like to talk about?</label>
+                  <select id="interest" name="interest" required aria-describedby="interest-error">
+                    <option value="">Choose a topic</option>
+                    <option value="walkthrough">Product walkthrough</option>
+                    <option value="pricing">Plans and pricing</option>
+                    <option value="enterprise">Enterprise rollout</option>
+                    <option value="technical">Technical or security question</option>
+                  </select>
+                  <p class="field__error" id="interest-error" aria-live="polite"></p>
+                </div>
+                <div class="field field--full">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="5" placeholder="What does your support setup look like, and what would you like to improve?" required aria-describedby="message-error"></textarea>
+                  <p class="field__error" id="message-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <p class="form-note">We use these details only to answer your message. No newsletter, no sales sequence, no sharing with anyone else.</p>
+
+              <div class="form-submit">
+                <button class="btn btn--primary" type="submit">Send message</button>
+                <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+              </div>
+            </form>
+
+            <div class="form-success" data-form-success tabindex="-1" role="status" aria-live="polite">
+              <div class="form-success__mark" aria-hidden="true">
+                <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg>
+              </div>
+              <h2>Thanks, <span data-success-name>there</span>. Message received.</h2>
+              <p>We will reply within one business day from hello@pulse.app. If it is easier to talk it through, call +1 (415) 555-0142 during business hours.</p>
+              <button class="btn btn--ghost" type="button" data-form-reset>Send another message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="PULSE home">
+            <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>PULSE</span>
+          </a>
+          <p class="site-footer__blurb">The command center for modern support teams. Every conversation, every metric, one clear view.</p>
+        </div>
+        <div class="site-footer__col">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Platform overview</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Book a demo</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="features.html#monitoring">Real-time monitoring</a></li>
+            <li><a href="features.html#team">Team management</a></li>
+            <li><a href="features.html#reporting">Automated reporting</a></li>
+            <li><a href="features.html#automation">Workflow automation</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:hello@pulse.app">hello@pulse.app</a></li>
+            <li><a href="tel:+14155550142">+1 (415) 555-0142</a></li>
+            <li><a href="contact.html">Book a walkthrough</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 PULSE Labs, Inc. All rights reserved.</span>
+        <span>Made for support teams everywhere.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vdb-designs · pick a design</title>
+<meta name="description" content="Four reusable design systems, each with the actual site it was extracted from. Pick one and look around.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141310'/%3E%3Crect x='5' y='5' width='9' height='9' rx='3' fill='%23ffc900'/%3E%3Crect x='18' y='5' width='9' height='9' rx='3' fill='%239fe3bb'/%3E%3Crect x='5' y='18' width='9' height='9' rx='3' fill='%23ff7a59'/%3E%3Crect x='18' y='18' width='9' height='9' rx='3' fill='%2374b9f2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f5f3ee; --ink:#141310; --grey:#6f6e66; --line:#ddd9cd; --accent:#ff4d00;
+  --cream:#fffdf7;
+  --coral:#ff7a59; --mint:#9fe3bb; --yellow:#ffc900;
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:60;padding:12px clamp(12px,4vw,32px)}
+.wrap.nav-in{max-width:880px;display:flex;align-items:center;gap:8px;padding:9px 10px 9px 22px;background:rgba(255,253,247,.64);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.72);border-radius:999px;box-shadow:0 0 0 1px rgba(20,19,16,.08),0 12px 36px rgba(20,19,16,.14),inset 0 1px 0 rgba(255,255,255,.92)}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){.wrap.nav-in{background:rgba(255,253,247,.94)}}
+.logo{font-weight:700;font-size:.95rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto;display:flex;gap:2px;align-items:center}
+nav.main a{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;color:rgba(20,19,16,.8);padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav.main a:hover{color:var(--ink);background:rgba(20,19,16,.07)}
+nav.main a.active{color:var(--ink);background:var(--accent)}
+@media(max-width:600px){
+  header.nav{padding:10px}
+  .wrap.nav-in{padding:8px 8px 8px 16px;gap:4px}
+  .logo{font-size:.82rem}
+  nav.main a{font-size:.59rem;letter-spacing:.06em;padding:7px 8px}
+}
+
+/* intro */
+.intro{padding:clamp(56px,10vh,112px) 0 clamp(36px,5vw,60px);text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:9px;margin:0;font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--grey)}
+.kicker::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.kicker b{color:var(--ink);font-weight:600}
+.intro h1{margin:22px auto 0;font-size:clamp(2.9rem,8.5vw,7.2rem);line-height:.94;letter-spacing:-.045em;font-weight:700;max-width:13ch}
+.intro h1 .dot{color:var(--accent)}
+.intro .lead{max-width:54ch;margin:24px auto 0;font-size:clamp(1rem,1.4vw,1.14rem);line-height:1.6;color:var(--grey)}
+.intro .lead strong{color:var(--ink);font-weight:600}
+
+/* designs */
+.designs{padding:clamp(10px,2vw,24px) 0 30px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,4.5vw,58px) clamp(20px,3vw,34px)}
+.project{min-width:0}
+.field{position:relative;display:flex;align-items:center;justify-content:center;min-height:clamp(300px,31vw,440px);padding:clamp(22px,4vw,46px);border-radius:var(--radius);overflow:hidden;text-decoration:none;isolation:isolate}
+.field.coral{background:var(--coral)}
+.field.mint{background:var(--mint)}
+.field.yellow{background:var(--yellow)}
+.field.ink{background:var(--ink)}
+
+.browser{display:block;width:min(100%,560px);border-radius:14px;overflow:hidden;background:var(--cream);box-shadow:0 22px 46px rgba(20,19,16,.2);transition:transform .35s ease,box-shadow .35s ease}
+.field.ink .browser{box-shadow:0 24px 52px rgba(0,0,0,.5)}
+.field:hover .browser,.field:focus-visible .browser{transform:translateY(-6px);box-shadow:0 32px 58px rgba(20,19,16,.26)}
+.field.ink:hover .browser,.field.ink:focus-visible .browser{box-shadow:0 34px 64px rgba(0,0,0,.62)}
+.browser .bar{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:var(--cream);border-bottom:1px solid rgba(20,19,16,.08)}
+.browser .bar i{width:8px;height:8px;border-radius:50%;background:#e6dfd2;flex:none}
+.browser .bar i:nth-child(1){background:#ff5f57}
+.browser .bar i:nth-child(2){background:#febc2e}
+.browser .bar i:nth-child(3){background:#28c840}
+.browser .bar em{margin-left:8px;font-style:normal;font-family:"JetBrains Mono",monospace;font-size:.62rem;color:var(--grey);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+
+.open{position:absolute;right:clamp(14px,2vw,22px);bottom:clamp(14px,2vw,22px);display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;background:var(--cream);color:var(--ink);font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:600;letter-spacing:.03em;box-shadow:0 8px 20px rgba(20,19,16,.18);transition:background .2s,color .2s,transform .25s ease}
+.open span{color:var(--accent);font-size:.8rem}
+.field:hover .open{transform:translateY(-2px)}
+.open:hover{background:var(--ink);color:var(--cream)}
+
+.meta{display:flex;align-items:flex-start;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin-top:22px}
+.meta h2{margin:0;font-size:clamp(1.7rem,3vw,2.5rem);line-height:1;letter-spacing:-.035em;font-weight:700}
+.src{margin:9px 0 0;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);font-weight:500}
+.desc{margin:12px 0 0;max-width:46ch;color:var(--grey);font-size:1rem;line-height:1.55}
+.desc strong{color:var(--ink);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:5px}
+.links a{font-size:.76rem;font-weight:500;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:2px;white-space:nowrap;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+.links a.accent{border-color:var(--accent)}
+.links a.accent:hover{color:var(--ink);border-color:var(--ink)}
+
+footer{border-top:1px solid var(--line);margin-top:44px;padding:22px 0 34px}
+.foot{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--grey)}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--accent)}
+.foot .mark{color:var(--accent)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:minmax(0,1fr);gap:44px}
+  .field{min-height:0;padding:20px 20px 58px}
+  .browser img{aspect-ratio:16/9}
+}
+@media(max-width:520px){
+  .intro{padding-top:40px}
+  .intro h1{font-size:clamp(2.6rem,14vw,4rem)}
+  .open{right:14px;bottom:14px;padding:8px 12px}
+  .meta{margin-top:18px}
+  .links{gap:8px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+  .browser,.open{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">vdb<span>designs</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#designs" class="active">designs</a>
+      <a href="https://github.com/TibeDev/vdb-designs" target="_blank" rel="noopener">github</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap intro">
+    <p class="kicker"><b>Four</b> design systems / four real sites</p>
+    <h1>Pick a design<span class="dot">.</span></h1>
+    <p class="lead">Each system below was pulled from an earlier build. Open the <strong>actual site</strong> to see the style in motion, or read the tokens and rules in its design system.</p>
+  </section>
+
+  <section class="wrap designs" id="designs" aria-label="Designs">
+    <div class="grid">
+
+      <article class="project rv">
+        <a class="field coral" href="paper-playground/site/" aria-label="Open the Paper Playground site">
+          <span class="browser">
+            <span class="bar"><i></i><i></i><i></i><em>paper-playground/site</em></span>
+            <img src="paper-playground/poster.jpg" alt="Paper Playground website preview" loading="lazy">
+          </span>
+          <span class="open">open site <span>↗</span></span>
+        </a>
+        <div class="meta">
+          <div>
+            <h2>Paper Playground</h2>
+            <p class="src">from Mingle / Instrument Sans + DM Mono</p>
+          </div>
+          <div class="links mono">
+            <a class="accent" href="paper-playground/site/">live site ↗</a>
+            <a href="https://github.com/TibeDev/vdb-designs/blob/main/paper-playground/design-system.md">design system</a>
+          </div>
+        </div>
+        <p class="desc">Warm paper desk, candy accents, live cursors and sticky-note play.</p>
+      </article>
+
+      <article class="project rv">
+        <a class="field mint" href="forest-signal/site/" aria-label="Open the Forest Signal site">
+          <span class="browser">
+            <span class="bar"><i></i><i></i><i></i><em>forest-signal/site</em></span>
+            <img src="forest-signal/poster.jpg" alt="Forest Signal website preview" loading="lazy">
+          </span>
+          <span class="open">open site <span>↗</span></span>
+        </a>
+        <div class="meta">
+          <div>
+            <h2>Forest Signal</h2>
+            <p class="src">from PULSE V2 + original PULSE type / Bricolage Grotesque + DM Sans</p>
+          </div>
+          <div class="links mono">
+            <a class="accent" href="forest-signal/site/">live site ↗</a>
+            <a href="https://github.com/TibeDev/vdb-designs/blob/main/forest-signal/design-system.md">design system</a>
+          </div>
+        </div>
+        <p class="desc">Cream paper, forest green and one coral signal for calm operations products.</p>
+      </article>
+
+      <article class="project rv">
+        <a class="field yellow" href="butter-awning/site/" aria-label="Open the Butter Awning site">
+          <span class="browser">
+            <span class="bar"><i></i><i></i><i></i><em>butter-awning/site</em></span>
+            <img src="butter-awning/poster.jpg" alt="Butter Awning website preview" loading="lazy">
+          </span>
+          <span class="open">open site <span>↗</span></span>
+        </a>
+        <div class="meta">
+          <div>
+            <h2>Butter Awning</h2>
+            <p class="src">from Sunday Club / Bricolage Grotesque + Figtree</p>
+          </div>
+          <div class="links mono">
+            <a class="accent" href="butter-awning/site/">live site ↗</a>
+            <a href="https://github.com/TibeDev/vdb-designs/blob/main/butter-awning/design-system.md">design system</a>
+          </div>
+        </div>
+        <p class="desc">Paper, butter and tomato colour blocks, scalloped awnings and packaging art.</p>
+      </article>
+
+      <article class="project rv">
+        <a class="field ink" href="cobalt-night/site/" aria-label="Open the Cobalt Night site">
+          <span class="browser">
+            <span class="bar"><i></i><i></i><i></i><em>cobalt-night/site</em></span>
+            <img src="cobalt-night/poster.jpg" alt="Cobalt Night website preview" loading="lazy">
+          </span>
+          <span class="open">open site <span>↗</span></span>
+        </a>
+        <div class="meta">
+          <div>
+            <h2>Cobalt Night</h2>
+            <p class="src">from VOID / Familjen Grotesk + IBM Plex Mono</p>
+          </div>
+          <div class="links mono">
+            <a class="accent" href="cobalt-night/site/">live site ↗</a>
+            <a href="https://github.com/TibeDev/vdb-designs/blob/main/cobalt-night/design-system.md">design system</a>
+          </div>
+        </div>
+        <p class="desc">Ink and cobalt night, bone daylight rooms, floating file cards and mono notes.</p>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Tibe Van den Brande</span>
+    <span>four sites, four systems<span class="mark">.</span></span>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>

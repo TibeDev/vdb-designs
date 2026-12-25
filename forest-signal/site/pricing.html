@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing | PULSE</title>
+  <meta name="description" content="Simple per-agent pricing for PULSE. Compare Starter, Growth and Scale plans for support monitoring, conversations, team performance and automated reporting.">
+  <meta name="theme-color" content="#f4f0e7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="PULSE home">
+        <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>PULSE</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="product.html">Product</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html" aria-current="page">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a demo</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a class="mobile-menu__link" href="product.html">Product</a>
+      <a class="mobile-menu__link" href="features.html">Features</a>
+      <a class="mobile-menu__link" href="pricing.html" aria-current="page">Pricing</a>
+      <a class="mobile-menu__link" href="contact.html">Contact</a>
+      <div class="mobile-menu__footer">
+        <a class="btn btn--primary btn--block" href="contact.html">Book a demo</a>
+        <p>Or email <a href="mailto:hello@pulse.app">hello@pulse.app</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--center pricing-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Pricing that follows your team.</h1>
+        <div class="page-hero__aside">
+          <p>Every plan starts with a 14-day trial and the same hands-on onboarding. Growth is the usual choice for teams of 10 to 30 agents.</p>
+          <div class="billing-toggle" data-billing-toggle role="group" aria-label="Billing period">
+            <button type="button" class="is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" data-billing="annual" aria-pressed="false">Annual <span class="billing-toggle__save">Save 20%</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans-wrap" aria-label="Plans">
+      <div class="container">
+        <div class="plans">
+          <article class="plan reveal">
+            <h2 class="plan__name">Starter</h2>
+            <p class="plan__desc">A clear view of the queue for small teams building their first proper support process.</p>
+            <div class="plan__price">
+              <span class="plan__currency">$</span>
+              <span class="plan__amount" data-monthly="29" data-annual="23">29</span>
+              <span class="plan__period">per agent / month</span>
+            </div>
+            <p class="plan__billing" data-billing-note>Billed monthly</p>
+            <a class="btn btn--ghost btn--block plan__cta" href="contact.html?plan=starter">Get started</a>
+            <ul class="plan__features">
+              <li>Up to <strong>10 agents</strong></li>
+              <li>Unified inbox for email, chat and social</li>
+              <li>Real-time dashboard</li>
+              <li>CSAT surveys and SLA policies</li>
+              <li><strong>3</strong> saved reports</li>
+              <li><strong>3</strong> automations</li>
+              <li>Email support</li>
+            </ul>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <h2 class="plan__name">Growth</h2>
+            <p class="plan__desc">For teams ready to plan capacity, spot sentiment shifts and hand the weekly report to PULSE.</p>
+            <div class="plan__price">
+              <span class="plan__currency">$</span>
+              <span class="plan__amount" data-monthly="59" data-annual="47">59</span>
+              <span class="plan__period">per agent / month</span>
+            </div>
+            <p class="plan__billing" data-billing-note>Billed monthly</p>
+            <a class="btn btn--signal btn--block plan__cta" href="contact.html?plan=growth">Start with Growth</a>
+            <ul class="plan__features">
+              <li><strong>Everything in Starter</strong></li>
+              <li><strong>Unlimited agents</strong></li>
+              <li>Automated weekly digests</li>
+              <li>Team capacity planning</li>
+              <li>Sentiment analysis</li>
+              <li><strong>Unlimited</strong> saved reports</li>
+              <li><strong>25</strong> automations</li>
+              <li><strong>Priority support</strong></li>
+            </ul>
+          </article>
+
+          <article class="plan reveal">
+            <h2 class="plan__name">Scale</h2>
+            <p class="plan__desc">For multi-team operations that need enterprise controls, separate workspaces and a named partner.</p>
+            <div class="plan__price">
+              <span class="plan__currency">$</span>
+              <span class="plan__amount" data-monthly="99" data-annual="79">99</span>
+              <span class="plan__period">per agent / month</span>
+            </div>
+            <p class="plan__billing" data-billing-note>Billed monthly</p>
+            <a class="btn btn--ghost btn--block plan__cta" href="contact.html?plan=scale">Talk to sales</a>
+            <ul class="plan__features">
+              <li><strong>Everything in Growth</strong></li>
+              <li>Multiple workspaces</li>
+              <li>SSO and SCIM</li>
+              <li>Custom roles and audit log</li>
+              <li>Sandbox environment</li>
+              <li><strong>Unlimited</strong> automations</li>
+              <li><strong>Dedicated success manager</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="compare" id="compare">
+      <div class="container">
+        <div class="compare__head reveal">
+          <h2>Compare plans</h2>
+          <p>Every plan covers the essentials. Pick the one that matches how your team works today.</p>
+        </div>
+        <div class="table-wrap reveal" role="region" aria-label="Plan comparison" tabindex="0">
+          <table class="compare-table">
+            <caption class="sr-only">Feature comparison across the Starter, Growth and Scale plans</caption>
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col">Starter</th>
+                <th scope="col">Growth</th>
+                <th scope="col">Scale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Agents</th>
+                <td>Up to 10</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <th scope="row">Unified inbox</th>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Real-time dashboard</th>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">CSAT surveys and SLA policies</th>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Saved reports</th>
+                <td>3</td>
+                <td>Unlimited</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <th scope="row">Automated weekly digests</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Team capacity planning</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Sentiment analysis</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Automations</th>
+                <td>3</td>
+                <td>25</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <th scope="row">Multiple workspaces</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">SSO and SCIM</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Custom roles and audit log</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Sandbox environment</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Dedicated success manager</th>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-no">Not included</span></td>
+                <td><span class="cell-yes" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.2 4.8 9 10 3.4"/></svg></span><span class="sr-only">Included</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Support</th>
+                <td>Email</td>
+                <td>Priority</td>
+                <td>Dedicated</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="faq__grid">
+          <div class="faq__intro reveal">
+            <h2>Questions, answered.</h2>
+            <p>Still unsure which plan fits? Tell us how your team works and we will point you to the right one.</p>
+            <a class="link-arrow" href="contact.html">Talk to us <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="faq-list reveal">
+            <details class="faq-item">
+              <summary>Can we switch plans later?</summary>
+              <p>Yes. You can move up at any time and the change applies from that day. Moving down takes effect at the next billing date, and nothing is deleted.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What counts as an agent?</summary>
+              <p>Any person who replies to customers or works inside the shared inbox. Team leads and admins count too. Read-only viewers do not.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How does annual billing work?</summary>
+              <p>Annual billing covers twelve months and is paid upfront. The annual prices shown are the effective monthly rate per agent. You save 20% compared with paying monthly.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Is there a free trial?</summary>
+              <p>Yes. Every plan starts with a 14-day trial with all features switched on. We help with setup and data import, so the first week is useful rather than just a test.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What happens to our data if we leave?</summary>
+              <p>You can export conversations, customer records and reports at any time in standard formats. After an account closes, active data is deleted on the schedule in our agreement, and we confirm it in writing.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="enterprise reveal">
+          <h2>Running support at scale?</h2>
+          <div class="enterprise__aside">
+            <p>Multiple brands, a strict security review, thousands of conversations a day. Tell us what your operation looks like and we will map the rollout with you.</p>
+            <a class="btn btn--on-dark" href="contact.html">Talk to sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="PULSE home">
+            <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>PULSE</span>
+          </a>
+          <p class="site-footer__blurb">The command center for modern support teams. Every conversation, every metric, one clear view.</p>
+        </div>
+        <div class="site-footer__col">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Platform overview</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Book a demo</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="features.html#monitoring">Real-time monitoring</a></li>
+            <li><a href="features.html#team">Team management</a></li>
+            <li><a href="features.html#reporting">Automated reporting</a></li>
+            <li><a href="features.html#automation">Workflow automation</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:hello@pulse.app">hello@pulse.app</a></li>
+            <li><a href="tel:+14155550142">+1 (415) 555-0142</a></li>
+            <li><a href="contact.html">Book a walkthrough</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 PULSE Labs, Inc. All rights reserved.</span>
+        <span>Made for support teams everywhere.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

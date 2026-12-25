@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Platform overview | PULSE</title>
+  <meta name="description" content="See how PULSE connects live monitoring, customer conversations, team management and automated reporting in one workspace.">
+  <meta name="theme-color" content="#f4f0e7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="PULSE home">
+        <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>PULSE</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="product.html" aria-current="page">Product</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a demo</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a class="mobile-menu__link" href="product.html" aria-current="page">Product</a>
+      <a class="mobile-menu__link" href="features.html">Features</a>
+      <a class="mobile-menu__link" href="pricing.html">Pricing</a>
+      <a class="mobile-menu__link" href="contact.html">Contact</a>
+      <div class="mobile-menu__footer">
+        <a class="btn btn--primary btn--block" href="contact.html">Book a demo</a>
+        <p>Or email <a href="mailto:hello@pulse.app">hello@pulse.app</a></p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--sand">
+      <div class="container">
+        <div class="page-hero__grid">
+          <h1 class="page-hero__title">From first reply to final report.</h1>
+          <div class="page-hero__aside">
+            <p>PULSE connects the live queue, the customer context and the numbers that tell you what to fix. One workspace, shared by everyone who touches the customer.</p>
+            <div class="page-hero__actions">
+              <a class="btn btn--primary" href="contact.html">See it with your data</a>
+              <a class="btn btn--ghost" href="#tour">Explore the platform</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="collage reveal" role="group" aria-label="Product preview">
+          <div class="ui-window collage__inbox">
+            <div class="convo__bar">
+              <div>
+                <span class="convo__id">#4821 · Email · Priority customer</span>
+                <h3 class="convo__subject">Order marked delivered, nothing arrived</h3>
+              </div>
+              <span class="convo__status">Waiting on courier</span>
+            </div>
+            <div class="convo__body">
+              <div class="convo__thread">
+                <div class="msg">
+                  <div class="msg__meta"><strong>Priya Nair</strong><span>09:14</span></div>
+                  <p class="msg__bubble">Hi, my order was marked delivered yesterday but nothing arrived. Can you check what happened?</p>
+                </div>
+                <div class="msg msg--agent">
+                  <div class="msg__meta"><strong>Jonas Weber</strong><span>09:18</span></div>
+                  <p class="msg__bubble">I'm sorry about that, Priya. I've opened a trace with the courier and flagged the order for a replacement.</p>
+                </div>
+                <div class="msg">
+                  <div class="msg__meta"><strong>Priya Nair</strong><span>09:19</span></div>
+                  <p class="msg__bubble">Thank you. Will the replacement arrive before Friday?</p>
+                </div>
+                <div class="composer"><span>Write a reply…</span><span class="ui-btn">Send</span></div>
+              </div>
+              <aside class="convo__side">
+                <h4>Customer</h4>
+                <div class="customer">
+                  <span class="avatar avatar--coral" aria-hidden="true">PN</span>
+                  <div><strong>Priya Nair</strong><span>VIP since 2021</span></div>
+                </div>
+                <dl class="facts">
+                  <div><dt>Orders</dt><dd>14</dd></div>
+                  <div><dt>Lifetime value</dt><dd>$2,480</dd></div>
+                  <div><dt>Last order</dt><dd>#4821</dd></div>
+                  <div><dt>Preferred channel</dt><dd>Email</dd></div>
+                </dl>
+                <div class="sentiment">
+                  <span>Sentiment <strong>Calmer</strong></span>
+                  <div class="sentiment-track" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i><i></i><i></i></div>
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <div class="ui-window collage__metric">
+            <div class="mini-head">
+              <div><span class="mini-kicker">Today at a glance</span><h4>Support health</h4></div>
+              <span class="mw-date">14 Oct</span>
+            </div>
+            <div class="mw-rows">
+              <div class="mw-row"><span>SLA attainment</span><strong>97.2%</strong><em>+0.8</em></div>
+              <div class="mw-row"><span>Avg first response</span><strong>1m 42s</strong><em>↓ 18s</em></div>
+              <div class="mw-row"><span>Customer satisfaction</span><strong>94.6%</strong><em>+2.1</em></div>
+              <div class="mw-row"><span>At-risk conversations</span><strong>4</strong><em class="is-warn">watch</em></div>
+            </div>
+          </div>
+
+          <div class="ui-window collage__digest">
+            <div class="digest-card__top">
+              <span class="digest-card__title">Weekly digest</span>
+              <span class="digest-card__tag">Sent Mon</span>
+            </div>
+            <p class="collage__digest-sub">Support performance · Oct 7 to 13</p>
+            <p class="digest-card__stat">94.6% CSAT <span>↑ 2.1 pts</span></p>
+            <div class="digest-card__bars" aria-hidden="true">
+              <span style="--h: 42%"></span>
+              <span style="--h: 55%"></span>
+              <span style="--h: 48%"></span>
+              <span style="--h: 64%"></span>
+              <span style="--h: 72%"></span>
+              <span style="--h: 58%"></span>
+              <span style="--h: 88%"></span>
+            </div>
+            <div class="digest-card__meta">
+              <span><strong>6</strong> recipients</span>
+              <span>Next: <strong>Mon, 08:00</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="narrative" id="tour">
+      <div class="container narrative__list">
+        <div class="feature-block reveal">
+          <div class="feature-block__copy">
+            <h2>See the queue before it becomes a problem.</h2>
+            <p>PULSE watches every channel at once and puts the conversations that need attention at the front. You get the full picture without refreshing five tabs.</p>
+            <ul class="check-list">
+              <li>Real-time SLA risk and response times by channel</li>
+              <li>Priority view that blends urgency, value and wait time</li>
+              <li>Alerts that reach the right lead the moment a target slips</li>
+            </ul>
+            <a class="link-arrow" href="features.html#monitoring">Explore monitoring <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="feature-block__visual visual-panel">
+            <div class="ui-window">
+              <div class="mini-head">
+                <div><span class="mini-kicker">Live overview</span><h4>Needs attention</h4></div>
+                <span class="mini-option">All channels</span>
+              </div>
+              <div class="mini-tiles">
+                <div class="mini-tile"><span>SLA risk</span><strong>4</strong><em class="is-risk">2 high</em></div>
+                <div class="mini-tile"><span>Waiting now</span><strong>12</strong><em>avg 6m</em></div>
+              </div>
+              <div class="mini-list">
+                <div class="mini-row">
+                  <span class="avatar avatar--coral" aria-hidden="true">PN</span>
+                  <div class="mini-row__text"><strong>Priya Nair</strong><span>Order #4821 hasn't arrived</span></div>
+                  <div class="mini-row__meta is-risk">At risk<small>SLA 8m left</small></div>
+                </div>
+                <div class="mini-row">
+                  <span class="avatar avatar--gold" aria-hidden="true">TO</span>
+                  <div class="mini-row__text"><strong>Tomás Oliveira</strong><span>Refund still pending after 6 days</span></div>
+                  <div class="mini-row__meta is-risk">At risk<small>SLA 14m left</small></div>
+                </div>
+                <div class="mini-row">
+                  <span class="avatar avatar--mint" aria-hidden="true">HC</span>
+                  <div class="mini-row__text"><strong>Hannah Cole</strong><span>Can I change my delivery address?</span></div>
+                  <div class="mini-row__meta is-ok">On track<small>SLA 1h 20m</small></div>
+                </div>
+              </div>
+              <div class="mini-footnote"><span><strong>97.2%</strong> SLA attainment today</span><span>Updated 10:42</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-block feature-block--reverse reveal">
+          <div class="feature-block__copy">
+            <h2>Balance the load before it tips.</h2>
+            <p>PULSE reads capacity, skills and urgency together. When someone is close to full, you see it early and can move work in a click. The context goes with it.</p>
+            <ul class="check-list">
+              <li>Live capacity by agent, skill and channel</li>
+              <li>Skill-based routing and clean handoffs</li>
+              <li>Coaching views tied to real conversations</li>
+            </ul>
+            <a class="link-arrow" href="features.html#team">Explore team management <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="feature-block__visual visual-panel visual-panel--mint">
+            <div class="ui-window">
+              <div class="mini-head">
+                <div><span class="mini-kicker">Team capacity</span><h4>Workload, right now</h4></div>
+                <span class="mini-option">Support · 12 online</span>
+              </div>
+              <div class="team-list">
+                <div class="team-row">
+                  <div class="team-row__top"><span class="team-row__name">Maya Kapoor <small>Lead</small></span><span class="team-row__val">72%</span></div>
+                  <div class="meter"><span style="width: 72%"></span></div>
+                </div>
+                <div class="team-row">
+                  <div class="team-row__top"><span class="team-row__name">Jonas Weber <small>Senior specialist</small></span><span class="team-row__val">88%</span></div>
+                  <div class="meter meter--warn"><span style="width: 88%"></span></div>
+                </div>
+                <div class="team-row">
+                  <div class="team-row__top"><span class="team-row__name">Amara Okafor <small>Specialist</small></span><span class="team-row__val">54%</span></div>
+                  <div class="meter"><span style="width: 54%"></span></div>
+                </div>
+                <div class="team-row">
+                  <div class="team-row__top"><span class="team-row__name">Luis Romero <small>Specialist</small></span><span class="team-row__val">79%</span></div>
+                  <div class="meter"><span style="width: 79%"></span></div>
+                </div>
+              </div>
+              <div class="rebalance">
+                <p><strong>Move 3 chats to Amara?</strong>Keeps Jonas under 80% and protects the afternoon queue.</p>
+                <span class="ui-btn">Preview</span>
+              </div>
+              <div class="mini-footnote"><span>First response after rebalance</span><strong>1m 26s</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-block reveal">
+          <div class="feature-block__copy">
+            <h2>Turn the week into a clear story.</h2>
+            <p>A weekly digest lands with the numbers that matter and the changes worth noticing. Open any figure to see the conversations behind it.</p>
+            <ul class="check-list">
+              <li>Scheduled digests for leads and executives</li>
+              <li>Drill-down from any metric to the conversations behind it</li>
+              <li>Shared views and exports for board meetings</li>
+            </ul>
+            <a class="link-arrow" href="features.html#reporting">Explore reporting <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="feature-block__visual visual-panel visual-panel--butter">
+            <div class="ui-window report-card">
+              <div class="mini-head">
+                <div><span class="mini-kicker">Weekly report</span><h4>Support performance</h4></div>
+                <span class="mini-option">Oct 7 to 13</span>
+              </div>
+              <div class="mini-tiles">
+                <div class="mini-tile"><span>Customer satisfaction</span><strong>94.6%</strong><em>+2.1 pts</em></div>
+                <div class="mini-tile"><span>Resolved on first reply</span><strong>86%</strong><em>+4%</em></div>
+              </div>
+              <div class="report-chart" aria-hidden="true">
+                <span style="--h: 46%"></span>
+                <span style="--h: 62%"></span>
+                <span style="--h: 54%"></span>
+                <span style="--h: 72%"></span>
+                <span style="--h: 66%"></span>
+                <span class="is-mint" style="--h: 80%"></span>
+                <span class="is-peak" style="--h: 94%"></span>
+              </div>
+              <div class="report-labels" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+              <div class="report-schedule">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6.5h12M5.5 1.8v2.4M10.5 1.8v2.4"/></svg>
+                <p><strong>Every Monday, 08:00</strong><br>Emailed to 6 people</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="day">
+      <div class="container day__grid">
+        <div class="day__intro reveal">
+          <h2>A calmer Monday, hour by hour.</h2>
+          <p>This is what a typical day looks like when the queue, the team and the reporting share one home.</p>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline__item">
+            <span class="timeline__time">08:42</span>
+            <div>
+              <h3>The digest is already waiting.</h3>
+              <p>Maya opens her laptop to a plain-language summary of yesterday: volume, SLA risk and two conversations that need a second look.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <span class="timeline__time">09:15</span>
+            <div>
+              <h3>A priority customer writes in.</h3>
+              <p>Priya's order is late. Her history, last order and rising frustration sit beside the message, so Jonas has context before he replies.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <span class="timeline__time">11:30</span>
+            <div>
+              <h3>The queue shifts.</h3>
+              <p>Two agents pass 85% capacity. PULSE flags the imbalance and suggests who to move, before response times slip.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <span class="timeline__time">16:10</span>
+            <div>
+              <h3>The day writes itself down.</h3>
+              <p>Tags, outcomes and CSAT are captured as work happens. No end-of-day cleanup, no spreadsheet stitching.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="integrations" id="integrations">
+      <div class="container">
+        <div class="integrations__head reveal">
+          <h2>Fits your stack. Not the other way around.</h2>
+          <p>Connect the tools your team already works in. PULSE keeps conversations, customer records and reporting in step without a six-month implementation.</p>
+        </div>
+        <div class="integrations__grid reveal">
+          <div class="integration-group">
+            <h3>Help desk</h3>
+            <ul>
+              <li>Zendesk</li>
+              <li>Intercom</li>
+              <li>Freshdesk</li>
+              <li>Help Scout</li>
+            </ul>
+          </div>
+          <div class="integration-group">
+            <h3>CRM and commerce</h3>
+            <ul>
+              <li>Salesforce</li>
+              <li>HubSpot</li>
+              <li>Shopify</li>
+              <li>Stripe</li>
+            </ul>
+          </div>
+          <div class="integration-group">
+            <h3>Team tools</h3>
+            <ul>
+              <li>Slack</li>
+              <li>Microsoft Teams</li>
+              <li>Jira</li>
+              <li>Linear</li>
+            </ul>
+          </div>
+        </div>
+        <p class="integrations__note reveal">Two-way sync for help desk and CRM tools. Setup takes about ten minutes, and our open API covers anything custom.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <svg class="cta-wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 78H330L360 58L392 78H500L528 18L560 116L588 50L610 78H790L820 56L850 78H1010L1040 34L1072 108L1100 58L1124 78H1440" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <div class="container cta-band__inner">
+        <h2>See your support in a new light.</h2>
+        <div class="cta-band__aside">
+          <p>Bring your trickiest queue and your busiest week. We'll show you how PULSE would untangle it.</p>
+          <a class="btn btn--primary" href="contact.html">Book a demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand" href="index.html" aria-label="PULSE home">
+            <svg viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8.5h6.2l2.2-5.4 3.6 10.6 2.7-7.2 1.5 2h14.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>PULSE</span>
+          </a>
+          <p class="site-footer__blurb">The command center for modern support teams. Every conversation, every metric, one clear view.</p>
+        </div>
+        <div class="site-footer__col">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="product.html">Platform overview</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Book a demo</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="features.html#monitoring">Real-time monitoring</a></li>
+            <li><a href="features.html#team">Team management</a></li>
+            <li><a href="features.html#reporting">Automated reporting</a></li>
+            <li><a href="features.html#automation">Workflow automation</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:hello@pulse.app">hello@pulse.app</a></li>
+            <li><a href="tel:+14155550142">+1 (415) 555-0142</a></li>
+            <li><a href="contact.html">Book a walkthrough</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>© 2026 PULSE Labs, Inc. All rights reserved.</span>
+        <span>Made for support teams everywhere.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
