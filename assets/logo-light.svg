@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 48" width="236" height="48" role="img" aria-label="vdb-designs">
+  <rect x="0" y="1" width="22" height="22" rx="7" fill="#C8F169"/>
+  <circle cx="11" cy="12" r="4.2" fill="#FF5C35"/>
+  <rect x="26" y="1" width="22" height="22" rx="7" fill="#102B24"/>
+  <path d="M30.5 13.5h3.2l2 4.2 2-4.2h3.2l-4 7.2h-2.4z" fill="#FF6A45"/>
+  <rect x="0" y="27" width="22" height="22" rx="7" fill="#F1C453"/>
+  <path d="M11 34a5.4 5.4 0 0 1 5.4 5.4H5.6A5.4 5.4 0 0 1 11 34z" fill="#C43B22"/>
+  <rect x="26" y="27" width="22" height="22" rx="7" fill="#2845FF"/>
+  <circle cx="40.5" cy="34" r="3.4" fill="#DFFF57"/>
+  <text x="62" y="32" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.6" fill="#24150E">vdb-designs</text>
+</svg>
