@@ -21,6 +21,7 @@ Four standalone visual identities pulled from earlier skill-built websites. **Ev
 - **Four independent design systems.** Paper Playground, Forest Signal, Butter Awning and Cobalt Night each live in their own folder with a complete `design-system.md`.
 - **The actual sites, not recordings.** Every folder ships the real static site under `site/`, so you can click through the components and interactions yourself.
 - **One gallery page.** A small selector at the repo root, styled after the portfolio, opens any of the four sites.
+- **Readable design systems.** Each design system link opens a viewer page with the rendered markdown, plus buttons to copy it, download the `.md` or open it on GitHub.
 - **Copy-paste tokens.** Every document opens with ready-to-paste CSS custom properties for type, colour, spacing, radii, shadows and easing.
 - **Component recipes.** Buttons, forms, cards, navigation, dialogs and feedback states are specified with values and interaction rules.
 - **No layout blueprints.** The docs describe visual DNA and reusable styling rules, not how to rebuild the original pages.

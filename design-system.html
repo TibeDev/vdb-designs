@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system · vdb-designs</title>
+<meta name="description" content="Read a vdb-designs design system, copy it, download the markdown or open it on GitHub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141310'/%3E%3Crect x='5' y='5' width='9' height='9' rx='3' fill='%23ffc900'/%3E%3Crect x='18' y='5' width='9' height='9' rx='3' fill='%239fe3bb'/%3E%3Crect x='5' y='18' width='9' height='9' rx='3' fill='%23ff7a59'/%3E%3Crect x='18' y='18' width='9' height='9' rx='3' fill='%2374b9f2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f5f3ee; --ink:#141310; --grey:#6f6e66; --line:#ddd9cd; --accent:#ff4d00;
+  --cream:#fffdf7; --codebg:#171912;
+  --radius:22px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1040px;margin:0 auto;padding:0 clamp(22px,5vw,48px)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:60;padding:12px clamp(14px,4vw,32px)}
+.wrap.nav-in{max-width:880px;display:flex;align-items:center;gap:8px;padding:9px 10px 9px 22px;background:rgba(255,253,247,.64);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.72);border-radius:999px;box-shadow:0 0 0 1px rgba(20,19,16,.08),0 12px 36px rgba(20,19,16,.14),inset 0 1px 0 rgba(255,255,255,.92)}
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){.wrap.nav-in{background:rgba(255,253,247,.94)}}
+.logo{font-weight:700;font-size:.95rem;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto;display:flex;gap:2px;align-items:center}
+nav.main a{font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;color:rgba(20,19,16,.8);padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav.main a:hover{color:var(--ink);background:rgba(20,19,16,.07)}
+nav.main a.icon-link{display:inline-flex;align-items:center;justify-content:center;padding:9px 11px}
+nav.main a.icon-link svg{display:block;width:17px;height:17px}
+@media(max-width:600px){
+  header.nav{padding:10px 14px}
+  .wrap.nav-in{padding:8px 8px 8px 16px;gap:4px}
+  .logo{font-size:.82rem}
+  nav.main a{font-size:.59rem;letter-spacing:.06em;padding:7px 9px}
+  nav.main a.icon-link{padding:7px 8px}
+  nav.main a.icon-link svg{width:15px;height:15px}
+}
+@media(max-width:360px){
+  header.nav{padding:10px 12px}
+  .wrap.nav-in{padding-left:14px}
+  .logo{font-size:.76rem}
+  nav.main a{font-size:.55rem;padding:7px 7px}
+}
+
+/* viewer */
+.viewer{padding-top:clamp(34px,6vh,64px);padding-bottom:70px}
+.viewer-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 20px;padding-bottom:22px;margin-bottom:34px;border-bottom:1px solid var(--line)}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:.76rem;font-weight:500;text-decoration:none;color:var(--grey);transition:color .2s}
+.back:hover{color:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:0 16px;border:1px solid rgba(20,19,16,.24);border-radius:999px;background:transparent;color:var(--ink);font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tool-btn:hover{background:rgba(20,19,16,.07);border-color:var(--ink)}
+.tool-btn.accent{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.tool-btn.accent:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.tool-btn.is-done{border-color:var(--accent);color:var(--accent)}
+
+/* markdown */
+.md{font-size:1.02rem;line-height:1.68;color:#2c2a25;max-width:100%}
+.md > *:first-child{margin-top:0}
+.md h1{margin:0 0 20px;font-size:clamp(2.35rem,6vw,4.2rem);line-height:.96;letter-spacing:-.042em;font-weight:700;color:var(--ink)}
+.md h2{margin:54px 0 14px;padding-top:24px;border-top:1px solid var(--line);font-size:clamp(1.6rem,3.2vw,2.25rem);line-height:1.05;letter-spacing:-.032em;font-weight:700;color:var(--ink)}
+.md h3{margin:32px 0 10px;font-size:1.22rem;line-height:1.2;letter-spacing:-.015em;font-weight:700;color:var(--ink)}
+.md h4{margin:24px 0 8px;font-size:1.02rem;font-weight:700;color:var(--ink)}
+.md p{margin:0 0 16px}
+.md ul,.md ol{margin:0 0 18px;padding-left:1.3em}
+.md li{margin:0 0 7px;padding-left:2px}
+.md li > p{margin-bottom:8px}
+.md strong{color:var(--ink);font-weight:700}
+.md em{font-style:italic}
+.md a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;transition:color .2s}
+.md a:hover{color:var(--accent)}
+.md code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.84em;padding:2px 6px;border-radius:5px;background:#eae6dc;color:var(--ink)}
+.md pre{margin:0 0 24px;padding:20px 22px;border-radius:14px;background:var(--codebg);color:#f4f0e6;overflow-x:auto;font-size:.8rem;line-height:1.65;scrollbar-width:thin}
+.md pre code{padding:0;background:none;color:inherit;font-size:inherit;white-space:pre}
+.md blockquote{margin:0 0 20px;padding:2px 0 2px 18px;border-left:3px solid var(--accent);color:var(--grey)}
+.md blockquote p{margin:0 0 8px}
+.md hr{display:none}
+.md .table-scroll{overflow-x:auto;margin:0 0 24px;border-top:1.5px solid var(--ink);scrollbar-width:thin}
+.md table{width:100%;min-width:560px;border-collapse:collapse;font-size:.92rem;line-height:1.45}
+.md th,.md td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.md th{padding-top:11px;padding-bottom:11px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.65rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.md td:last-child,.md th:last-child{padding-right:0}
+.md td code,.md th code{font-size:.8em;white-space:nowrap}
+.error{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--cream)}
+
+/* cursor */
+.has-cursor,.has-cursor *{cursor:none!important}
+.cursor{position:fixed;left:0;top:0;z-index:10000;pointer-events:none;opacity:0;transform:translate(-50%,-50%);transition:opacity .18s ease}
+#cursor{width:9px;height:9px;border-radius:50%;background:var(--accent);z-index:10001}
+#cursorOutline{width:42px;height:42px;border:1.5px solid rgba(111,110,102,.55);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:width .22s cubic-bezier(.2,.7,.2,1),height .22s cubic-bezier(.2,.7,.2,1),background .2s,border-color .2s,opacity .18s ease}
+#cursorOutline svg{width:22px;height:22px;opacity:0;transform:scale(.6);transition:opacity .16s ease,transform .22s cubic-bezier(.2,.7,.2,1)}
+.has-cursor.cursor-visible .cursor{opacity:1}
+.has-cursor.cursor-link #cursorOutline{width:50px;height:50px;border-color:var(--accent)}
+.has-cursor.cursor-cell #cursor{opacity:0}
+.has-cursor.cursor-cell #cursorOutline{width:56px;height:56px;border-color:var(--accent);background:var(--accent)}
+.has-cursor.cursor-cell #cursorOutline svg{opacity:1;transform:scale(1)}
+
+footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
+.foot{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:.74rem;color:var(--grey)}
+
+@media(max-width:700px){
+  .viewer{padding-top:26px}
+  .viewer-bar{align-items:flex-start;flex-direction:column;margin-bottom:26px;padding-bottom:18px}
+  .tool-btn{min-height:36px;padding:0 13px;font-size:.62rem}
+  .md{font-size:.98rem}
+  .md h2{margin-top:42px}
+  .md pre{padding:16px 16px;font-size:.74rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .cursor{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html">vdb<span>designs</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html#designs">designs</a>
+      <a class="icon-link" href="https://github.com/TibeDev/vdb-designs" target="_blank" rel="noopener" aria-label="vdb-designs on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap viewer">
+  <div class="viewer-bar">
+    <a class="back mono" href="index.html#designs">← all designs</a>
+    <div class="actions">
+      <button class="tool-btn" id="copy-btn" type="button">copy markdown</button>
+      <a class="tool-btn" id="download-btn" download>download .md</a>
+      <a class="tool-btn accent" id="github-btn" href="https://github.com/TibeDev/vdb-designs" target="_blank" rel="noopener">open on github ↗</a>
+    </div>
+  </div>
+  <article class="md" id="md" aria-live="polite">
+    <p class="error">Loading design system…</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Tibe Van den Brande</span>
+  </div>
+</footer>
+
+<div class="cursor" id="cursor" data-duration="0" aria-hidden="true"></div>
+<div class="cursor" id="cursorOutline" data-duration="500" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fffdf7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></div>
+
+<script src="assets/marked.min.js"></script>
+<script src="assets/cursor.js" defer></script>
+<script>
+(() => {
+  const DESIGNS = {
+    'paper-playground': 'Paper Playground',
+    'forest-signal': 'Forest Signal',
+    'butter-awning': 'Butter Awning',
+    'cobalt-night': 'Cobalt Night'
+  };
+  const REPO = 'https://github.com/TibeDev/vdb-designs/blob/main/';
+  const slug = new URLSearchParams(location.search).get('d');
+  const article = document.getElementById('md');
+  const copyBtn = document.getElementById('copy-btn');
+  const downloadBtn = document.getElementById('download-btn');
+  const githubBtn = document.getElementById('github-btn');
+
+  if (!slug || !Object.prototype.hasOwnProperty.call(DESIGNS, slug)) {
+    document.title = 'Design system not found · vdb-designs';
+    article.innerHTML = '<p class="error">Design system not found. <a href="index.html#designs">Back to all designs</a>.</p>';
+    [copyBtn, downloadBtn].forEach((el) => { el.hidden = true; });
+    return;
+  }
+
+  const name = DESIGNS[slug];
+  const file = slug + '/design-system.md';
+  document.title = name + ' design system · vdb-designs';
+  downloadBtn.href = file;
+  downloadBtn.setAttribute('download', slug + '-design-system.md');
+  githubBtn.href = REPO + file;
+
+  article.innerHTML = '<p class="error">Loading design system…</p>';
+  fetch(file)
+    .then((res) => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    })
+    .then((markdown) => {
+      let html = marked.parse(markdown, { gfm: true, breaks: false });
+      const box = document.createElement('div');
+      box.innerHTML = html;
+      box.querySelectorAll('table').forEach((table) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'table-scroll';
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      });
+      article.replaceChildren(...box.childNodes);
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(markdown);
+        } catch (err) {
+          const ta = document.createElement('textarea');
+          ta.value = markdown;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        copyBtn.textContent = 'copied!';
+        copyBtn.classList.add('is-done');
+        clearTimeout(copyBtn._t);
+        copyBtn._t = setTimeout(() => {
+          copyBtn.textContent = 'copy markdown';
+          copyBtn.classList.remove('is-done');
+        }, 1600);
+      });
+    })
+    .catch(() => {
+      article.innerHTML = '<p class="error">Could not load this design system. If you opened this file directly, serve the folder over HTTP. <a href="index.html#designs">Back to all designs</a>.</p>';
+      [copyBtn, downloadBtn].forEach((el) => { el.hidden = true; });
+    });
+})();
+</script>
+</body>
+</html>
