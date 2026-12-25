@@ -6,8 +6,6 @@
   </picture>
 </p>
 
-<p align="center">A growing library of reusable design systems, each with the actual site it came from.</p>
-
 <p align="center">
   <a href="https://tibedev.github.io/vdb-designs/">Live gallery</a> ·
   <a href="#designs">Designs</a> ·
