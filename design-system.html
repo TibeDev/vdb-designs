@@ -61,7 +61,12 @@ nav.main a.icon-link svg{display:block;width:17px;height:17px}
 .tool-btn:hover{background:rgba(20,19,16,.07);border-color:var(--ink)}
 .tool-btn.accent{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .tool-btn.accent:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.tool-btn.icon{width:38px;min-height:38px;padding:0;flex:none}
+.tool-btn.icon svg{display:block;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool-btn.icon .icon-check{display:none}
 .tool-btn.is-done{border-color:var(--accent);color:var(--accent)}
+.tool-btn.icon.is-done .icon-copy{display:none}
+.tool-btn.icon.is-done .icon-check{display:block}
 
 /* markdown */
 .md{font-size:1.02rem;line-height:1.68;color:#2c2a25;max-width:100%}
@@ -111,6 +116,7 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
   .viewer{padding-top:26px}
   .viewer-bar{align-items:flex-start;flex-direction:column;margin-bottom:26px;padding-bottom:18px}
   .tool-btn{min-height:36px;padding:0 13px;font-size:.62rem}
+  .tool-btn.icon{width:36px;padding:0}
   .md{font-size:.98rem}
   .md h2{margin-top:42px}
   .md pre{padding:16px 16px;font-size:.74rem}
@@ -139,8 +145,13 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
   <div class="viewer-bar">
     <a class="back mono" href="index.html#designs">← all designs</a>
     <div class="actions">
-      <button class="tool-btn" id="copy-btn" type="button">copy markdown</button>
-      <a class="tool-btn" id="download-btn" download>download .md</a>
+      <button class="tool-btn icon" id="copy-btn" type="button" aria-label="Copy markdown" title="Copy markdown">
+        <svg class="icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></svg>
+        <svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+      </button>
+      <a class="tool-btn icon" id="download-btn" download aria-label="Download markdown" title="Download markdown">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+      </a>
       <a class="tool-btn accent" id="github-btn" href="https://github.com/TibeDev/vdb-designs" target="_blank" rel="noopener">open on github ↗</a>
     </div>
   </div>
@@ -220,12 +231,14 @@ footer{border-top:1px solid var(--line);margin-top:10px;padding:22px 0 34px}
           document.execCommand('copy');
           ta.remove();
         }
-        copyBtn.textContent = 'copied!';
         copyBtn.classList.add('is-done');
+        copyBtn.setAttribute('aria-label', 'Copied');
+        copyBtn.title = 'Copied';
         clearTimeout(copyBtn._t);
         copyBtn._t = setTimeout(() => {
-          copyBtn.textContent = 'copy markdown';
           copyBtn.classList.remove('is-done');
+          copyBtn.setAttribute('aria-label', 'Copy markdown');
+          copyBtn.title = 'Copy markdown';
         }, 1600);
       });
     })

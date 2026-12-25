@@ -38,7 +38,7 @@
   document.body.addEventListener('pointermove', (event) => {
     xPos = event.clientX;
     yPos = event.clientY;
-    root.classList.toggle('cursor-cell', !!event.target.closest?.('.project'));
+    root.classList.toggle('cursor-cell', !!event.target.closest?.('.field'));
     root.classList.toggle('cursor-link', !!event.target.closest?.('a,button'));
     if (!started) {
       started = true;
